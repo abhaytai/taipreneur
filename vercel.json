@@ -310,6 +310,14 @@
       "destination": "/only-5-ways-to-get-customers/index.html"
     },
     {
+      "source": "/is-qnet-a-scam-or-legit",
+      "destination": "/is-qnet-a-scam-or-legit/index.html"
+    },
+    {
+      "source": "/is-qnet-a-scam-or-legit/",
+      "destination": "/is-qnet-a-scam-or-legit/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
