@@ -25,9 +25,9 @@ const FACTS = [
 const PRICING = [
   { svc: "Website Development", name: "Website Development", href: "/website-development", inr: "₹9,999", usd: "≈$120", unit: "one-time", notes: ["Maintenance is optional and billed separately."], free: "We make your current site fast.", spec: [{ min: 9999 }], desc: "Fast, mobile-first websites built to rank and convert." },
   { svc: "SEO, AEO and GEO", name: "SEO / AEO / GEO", href: "/seo-geo-aeo", inr: "₹9,999/month", usd: "≈$120/mo", unit: "", notes: [], free: "A list of fixes your site needs.", spec: [{ min: 9999, mon: true }], desc: "Monthly SEO, answer engine and generative engine optimization." },
+  { svc: "Digital Marketing", name: "Digital Marketing", href: "/digital-marketing", inr: "₹9,999/month + your own ad budget", usd: "≈$120/mo + ad spend", unit: "", notes: ["The ad budget is paid by you directly to the ad platforms."], free: "An ads and lead-tracking check.", spec: [{ min: 9999, mon: true }], desc: "Google, Meta and YouTube campaigns managed against cost per lead." },
   { svc: "WhatsApp CRM Agent", name: "WhatsApp CRM Agent", href: "/ai-automation", inr: "₹24,999 setup + ₹4,999/month", usd: "≈$300 + $60/mo", unit: "", notes: ["The client pays WhatsApp, BSP and Meta fees directly."], free: "We set up your Meta Business Verification.", spec: [{ min: 24999, label: "Setup" }, { min: 4999, mon: true, label: "Monthly" }], desc: "A WhatsApp agent that replies to enquiries, qualifies them and keeps your CRM up to date." },
-  { svc: "AI Automation", name: "AI Automation: per workflow", href: "/ai-automation", inr: "₹14,999 per workflow", usd: "≈$180 per workflow", unit: "one-time", notes: [], free: "A look at what in your business can be automated, plus a free report.", spec: [{ min: 14999, label: "Per workflow" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
-  { svc: "AI Automation", name: "AI Automation: monthly", href: "/ai-automation", inr: "₹9,999/month", usd: "≈$120/mo", unit: "", notes: [], free: "A look at what in your business can be automated, plus a free report.", spec: [{ min: 9999, mon: true, label: "Monthly" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
+  { svc: "AI Automation", name: "AI Automation", href: "/ai-automation", inr: "₹14,999 per workflow", usd: "≈$180 per workflow, then $120/mo", unit: "one-time, then ₹9,999/month", notes: [], free: "A look at what in your business can be automated, plus a free report.", spec: [{ min: 14999, label: "Per workflow" }, { min: 9999, mon: true, label: "Monthly, after the one-time workflow" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
   { svc: "Build MVP in 30 Days", name: "Build MVP in 30 Days", href: "/build-mvp-in-30-days", inr: "₹49,999", usd: "≈$600", unit: "one-time, 50% upfront", notes: ["Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote."], free: "We help you finalise your pain points and USP.", spec: [{ min: 49999 }], desc: "Your startup's first working product, with one core user flow deployed in 30 days." },
 ];
 const PRICE_FOOT = ["Starting prices. Third-party costs (ads, hosting, WhatsApp/Meta fees, AI API usage) are paid by the client.", "USD is approximate. Final invoice in INR or USD, as agreed."];
@@ -39,8 +39,8 @@ const PRICE_UI = {
   "Website Development": { amt: "₹9,999", per: "one-time", sub: "" },
   "SEO / AEO / GEO": { amt: "₹9,999", per: "/month", sub: "" },
   "WhatsApp CRM Agent": { amt: "₹24,999", per: "setup", plus: "+ ₹4,999/month", sub: "" },
-  "AI Automation: per workflow": { amt: "₹14,999", per: "per workflow", sub: "one-time" },
-  "AI Automation: monthly": { amt: "₹9,999", per: "/month", sub: "" },
+  "Digital Marketing": { amt: "₹9,999", per: "/month", plus: "+ your own ad budget", sub: "" },
+  "AI Automation": { amt: "₹14,999", per: "per workflow", plus: "one-time, then ₹9,999/month", sub: "" },
   "Build MVP in 30 Days": { amt: "₹49,999", per: "one-time", sub: "50% upfront" },
 };
 for (const x of PRICING) Object.assign(x, PRICE_UI[x.name]);
@@ -132,7 +132,7 @@ const PAGES = [
       ["What can AI automate in a small business?", "Lead capture from forms and ads, instant WhatsApp and email follow-up, CRM updates, call and visit booking, reminders and reporting. These are repetitive steps where a missed or late reply costs you enquiries. Decisions that need judgement stay with your team."],
       ["Can AI reply to WhatsApp enquiries automatically?", "Yes, with limits. AI can answer common questions, qualify the enquiry and book a call, and it should hand uncertain chats to your staff. WhatsApp also restricts repeated messages to people who never replied, so follow-up must stop when someone says no."],
       ["Will AI automation replace my sales or front-desk team?", "No. It handles the first reply, follow-up and booking so enquiries are not missed, especially at night and on weekends. Your team takes over the conversations that need judgement, such as pricing, objections and visits."],
-      ["How much does AI automation cost?", "There are two bills: the one-time build, and monthly running costs such as WhatsApp messages, AI usage, CRM and support. We list both in the quote after a free 15-minute call, so you know the full cost before work starts."],
+      ["How much does AI automation cost?", "AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), then ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated, and send you a free report."],
     ],
     related: ["digital-marketing", "real-estate-lead-generation", "website-development"],
   },
@@ -355,7 +355,7 @@ const PAGES = [
     faq: [
       ["How much does a WhatsApp CRM agent cost in India?", "A WhatsApp CRM agent starts from ₹24,999 setup (≈$300) plus ₹4,999 a month (≈$60/mo). You pay WhatsApp, BSP and Meta fees directly to the provider. Your final quote is given after a free 15-minute call."],
       ["How much does a website cost in India?", "Website development starts from ₹9,999 (≈$120), one-time. Maintenance is optional and billed separately. The final price depends on pages and features, and we make your current site fast for free first."],
-      ["How much do SEO, AEO and GEO services cost?", "SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo). Before you pay anything, we send you a free list of the fixes your site needs."],
+      ["How much do SEO, AEO, GEO and digital marketing cost?", "SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo), and we send you a free list of the fixes your site needs first. Digital marketing starts from ₹9,999 a month (≈$120/mo) plus your own ad budget, paid directly to the ad platforms, and we start with a free ads and lead-tracking check."],
       ["How much does AI automation cost?", "AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), or from ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated."],
       ["How much does it cost to build an MVP in 30 days?", "Building an MVP in 30 days starts from ₹49,999 (≈$600), one-time, with 50% upfront. The fixed scope is one core user flow, deployed, in 30 days. A bigger scope gets a quote. A free session on the problems you are solving comes first."],
       ["Are these final prices, and what is not included?", "No. These are starting prices, and your final quote comes after a free 15-minute call. Third-party costs such as ads, hosting, WhatsApp and Meta fees and AI API usage are paid by you. USD is approximate, and the final invoice is in INR or USD, as agreed."],

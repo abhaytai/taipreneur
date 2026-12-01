@@ -179,7 +179,7 @@ Q: Will AI automation replace my sales or front-desk team?
 A: No. It handles the first reply, follow-up and booking so enquiries are not missed, especially at night and on weekends. Your team takes over the conversations that need judgement, such as pricing, objections and visits.
 
 Q: How much does AI automation cost?
-A: There are two bills: the one-time build, and monthly running costs such as WhatsApp messages, AI usage, CRM and support. We list both in the quote after a free 15-minute call, so you know the full cost before work starts.
+A: AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), then ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated, and send you a free report.
 
 ## Build your MVP from 0 to 1 in 30 days
 URL: https://taipreneur.com/build-mvp-in-30-days
@@ -638,9 +638,9 @@ Every service starts with something free. Final quote after a free 15-minute cal
 ### Starting prices (INR; USD is approximate)
 - Website Development: from ₹9,999, one-time (≈$120). Maintenance is optional and billed separately. Free first: We make your current site fast.
 - SEO / AEO / GEO: from ₹9,999/month (≈$120/mo). Free first: A list of fixes your site needs.
+- Digital Marketing: from ₹9,999/month + your own ad budget (≈$120/mo + ad spend). The ad budget is paid by you directly to the ad platforms. Free first: An ads and lead-tracking check.
 - WhatsApp CRM Agent: from ₹24,999 setup + ₹4,999/month (≈$300 + $60/mo). The client pays WhatsApp, BSP and Meta fees directly. Free first: We set up your Meta Business Verification.
-- AI Automation: per workflow: from ₹14,999 per workflow, one-time (≈$180 per workflow). Free first: A look at what in your business can be automated, plus a free report.
-- AI Automation: monthly: from ₹9,999/month (≈$120/mo). Free first: A look at what in your business can be automated, plus a free report.
+- AI Automation: from ₹14,999 per workflow, one-time, then ₹9,999/month (≈$180 per workflow, then $120/mo). Free first: A look at what in your business can be automated, plus a free report.
 - Build MVP in 30 Days: from ₹49,999, one-time, 50% upfront (≈$600). Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote. Free first: We help you finalise your pain points and USP.
 - Starting prices. Third-party costs (ads, hosting, WhatsApp/Meta fees, AI API usage) are paid by the client.
 - USD is approximate. Final invoice in INR or USD, as agreed.
@@ -653,8 +653,8 @@ A: A WhatsApp CRM agent starts from ₹24,999 setup (≈$300) plus ₹4,999 a mo
 Q: How much does a website cost in India?
 A: Website development starts from ₹9,999 (≈$120), one-time. Maintenance is optional and billed separately. The final price depends on pages and features, and we make your current site fast for free first.
 
-Q: How much do SEO, AEO and GEO services cost?
-A: SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo). Before you pay anything, we send you a free list of the fixes your site needs.
+Q: How much do SEO, AEO, GEO and digital marketing cost?
+A: SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo), and we send you a free list of the fixes your site needs first. Digital marketing starts from ₹9,999 a month (≈$120/mo) plus your own ad budget, paid directly to the ad platforms, and we start with a free ads and lead-tracking check.
 
 Q: How much does AI automation cost?
 A: AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), or from ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated.
