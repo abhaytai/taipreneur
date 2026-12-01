@@ -31,6 +31,13 @@ Send us your website address and we will make it faster, free, with no obligatio
 - Web apps, dashboards and customer portals
 - Android and iOS mobile apps
 
+### Stacks we build on
+- Fast business sites: WordPress
+- Custom sites and web apps: React or Next.js
+- Backend, database and storage: Firebase, Supabase, AWS (EC2 and S3)
+- Sign-in for your users: Google sign-in and similar
+- We pick the simplest stack that fits what you need
+
 ### What is included
 - Mobile-first design and fast loading
 - On-page SEO foundations: titles, headings, clean URLs, sitemap, schema
@@ -62,19 +69,22 @@ A: Yes. We keep existing URLs, add redirects where needed and check indexing bef
 Q: What should a business website include to get enquiries?
 A: A fast, mobile-friendly layout, a clear enquiry form, WhatsApp and booking-call buttons, and on-page SEO basics: titles, headings, a sitemap and schema. Analytics and Search Console should be set up from launch so you can see which pages bring enquiries.
 
+Q: Which technologies do you build websites with?
+A: WordPress for fast business sites, and React or Next.js for custom sites and web apps. For the backend, database and storage we use Firebase, Supabase or AWS (EC2 and S3), with Google sign-in where your users need to log in. We pick the simplest stack that fits what you need.
+
 Q: Is a mobile-friendly website important for SEO?
 A: Yes. Most visitors in India browse on phones, and Google mainly uses the mobile version of a page for indexing. We build mobile-first, then test on real devices, so the site loads fast and reads well on small screens.
 
 Q: Do you build e-commerce websites and mobile apps?
 A: Yes. We build business and college websites, real estate listing sites, e-commerce stores with payments and inventory, web apps, dashboards and customer portals, and Android and iOS mobile apps. The scope and quote are agreed after a short call.
 
-## Digital marketing managed against cost per lead
+## We create ads that turn into appointments
 URL: https://taipreneur.com/digital-marketing
 Updated: 2026-12-01
 
-Google, Meta and YouTube campaigns managed against cost per lead. Digital marketing for colleges, real estate and growing businesses. Get a quote.
+We create ads that turn into appointments. Google, Meta and YouTube campaigns tracked end to end with Meta CAPI and Google offline conversions. Get a quote.
 
-We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.
+We run Google, Meta and YouTube campaigns, then track every enquiry from the ad to the booked appointment, so you know what each campaign really brings and what it costs.
 
 ### Free: an ads and lead-tracking check
 Tell us what you run today and we will show you where leads are lost, free.
@@ -87,6 +97,12 @@ Tell us what you run today and we will show you where leads are lost, free.
 - Meta Ads: Facebook and Instagram lead campaigns
 - YouTube advertising and retargeting
 - Content and social media to support your ads and search visibility
+
+### How every ad is tracked to an appointment
+- Meta Pixel and Conversions API (CAPI) set up, so Meta sees real results
+- Google Ads offline conversions with the click ID (GCLID), so Google learns which enquiries became appointments
+- The source of every enquiry saved with the lead
+- Booked appointments sent back to Meta and Google, so ads find more people like them
 
 ### What you get
 - Campaign set-up with conversion tracking
@@ -185,7 +201,7 @@ A: AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workf
 URL: https://taipreneur.com/build-mvp-in-30-days
 Updated: 2026-12-01
 
-Build your startup's first working product (MVP) in 30 days, working closely with you. Free session on the problems you are solving. Bangalore.
+Build your startup's first working product (MVP) in 30 days, working closely with you. From ₹49,999. Free session on the problems you are solving. Bangalore.
 
 This service is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.
 
@@ -194,6 +210,12 @@ Book a free session and we will work through your problem with you before you sp
 - We go through the pain points and problems you are trying to solve
 - We help you pick the one problem worth building first
 - You leave with a clear next step, whether or not you work with us
+
+### What is included
+- One core user flow, built and deployed in 30 days
+- The same stack we use for websites: React or Next.js, with Firebase, Supabase or AWS behind it, and Google sign-in if your users need to log in
+- A plan you agree with us in week 1, so the scope stays fixed
+- A bigger scope is quoted separately
 
 ### Who it is for
 - First-time founders with an idea and no product yet
@@ -206,7 +228,7 @@ Book a free session and we will work through your problem with you before you sp
 - We keep the first version small so it can be finished in 30 days
 
 ### How the 30 days run
-- Week 1: define the problem, the user and what the first version must do
+- Week 1: check who needs it, what competitors do and what makes you different, then agree the one flow to build
 - Week 2: build the core of the product
 - Week 3: put it in front of real users and fix what they struggle with
 - Week 4: finish, launch and plan what comes next
@@ -220,7 +242,10 @@ Q: Can you really build it in 30 days?
 A: Yes, when the first version is kept small and focused on one problem. We agree the scope with you in the first week so 30 days stays realistic.
 
 Q: How much does it cost?
-A: We quote after the free session, once we know what you are building, so you know the cost before work starts.
+A: It starts from ₹49,999 (≈$600), one-time, with 50% upfront. That covers one core user flow, deployed in 30 days. A bigger scope gets a quote, and you know the cost before work starts.
+
+Q: What do you build it with?
+A: React or Next.js for the product, with Firebase, Supabase or AWS (EC2 and S3) for the backend, database and storage, and Google sign-in where your users need to log in. We pick the simplest stack that fits your first version.
 
 Q: Do I need a technical background?
 A: No. You bring the problem and the knowledge of your users. We handle the building.
@@ -631,7 +656,7 @@ A: Abhay Tai works directly on every project, from strategy to campaigns, websit
 URL: https://taipreneur.com/pricing
 Updated: 2026-12-01
 
-Simple starting prices in INR for websites, SEO, GEO and AEO, WhatsApp CRM agents, AI automation and MVPs. Free offer with each. Quote after a free call.
+Simple starting prices in INR for websites, SEO, GEO and AEO, digital marketing, AI automation and MVPs. Free offer with each. Quote after a free call.
 
 Every service starts with something free. Final quote after a free 15-minute call.
 
@@ -639,7 +664,6 @@ Every service starts with something free. Final quote after a free 15-minute cal
 - Website Development: from ₹9,999, one-time (≈$120). Maintenance is optional and billed separately. Free first: We make your current site fast.
 - SEO / AEO / GEO: from ₹9,999/month (≈$120/mo). Free first: A list of fixes your site needs.
 - Digital Marketing: from ₹9,999/month + your own ad budget (≈$120/mo + ad spend). The ad budget is paid by you directly to the ad platforms. Free first: An ads and lead-tracking check.
-- WhatsApp CRM Agent: from ₹24,999 setup + ₹4,999/month (≈$300 + $60/mo). The client pays WhatsApp, BSP and Meta fees directly. Free first: We set up your Meta Business Verification.
 - AI Automation: from ₹14,999 per workflow, one-time, then ₹9,999/month (≈$180 per workflow, then $120/mo). Free first: A look at what in your business can be automated, plus a free report.
 - Build MVP in 30 Days: from ₹49,999, one-time, 50% upfront (≈$600). Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote. Free first: We help you finalise your pain points and USP.
 - Starting prices. Third-party costs (ads, hosting, WhatsApp/Meta fees, AI API usage) are paid by the client.
@@ -647,8 +671,8 @@ Every service starts with something free. Final quote after a free 15-minute cal
 
 ### Questions and answers
 
-Q: How much does a WhatsApp CRM agent cost in India?
-A: A WhatsApp CRM agent starts from ₹24,999 setup (≈$300) plus ₹4,999 a month (≈$60/mo). You pay WhatsApp, BSP and Meta fees directly to the provider. Your final quote is given after a free 15-minute call.
+Q: What is the AI Appointment Setter?
+A: It is coming soon. It is about generating enquiries and turning them into booked appointments. You can join the waitlist on WhatsApp, and pricing is shared when it launches.
 
 Q: How much does a website cost in India?
 A: Website development starts from ₹9,999 (≈$120), one-time. Maintenance is optional and billed separately. The final price depends on pages and features, and we make your current site fast for free first.

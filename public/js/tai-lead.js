@@ -78,7 +78,7 @@
               '<label>Phone or WhatsApp<input name="phone" type="tel" autocomplete="tel" required></label>' +
             '</div>' +
             '<label>Email<input name="email" type="email" autocomplete="email" required></label>' +
-            '<label class="' + (pilotOn ? 'tl-svc' : '') + '">What do you need?<select name="service" required><option value=""' + (pilotOn ? '' : ' selected') + '>Choose one</option><option>Website Development</option><option>Digital Marketing</option><option>AI Automation</option><option>SEO, GEO and AEO</option>' + (pilotOn ? '<option selected>Free 7-day pilot</option>' : '') + '<option>Not sure yet</option></select></label>' +
+            '<label class="' + (pilotOn ? 'tl-svc' : '') + '">What do you need?<select name="service" required><option value=""' + (pilotOn ? '' : ' selected') + '>Choose one</option><option>Website Development</option><option>Digital Marketing</option><option>AI Automation</option><option>SEO, GEO and AEO</option><option>Build MVP in 30 Days</option><option>AI Appointment Setter (waitlist)</option>' + (pilotOn ? '<option selected>Free 7-day pilot</option>' : '') + '<option>Not sure yet</option></select></label>' +
             '<label>' + (pilotOn ? 'Your problem' : 'Anything we should know? (optional)') + '<textarea name="message"' + (pilotOn ? ' rows="2" placeholder="Pick one above, or type it here"' : '') + '></textarea></label>' +
             '<button class="tl-btn" type="submit">Send enquiry</button>' +
             '<p class="tl-msg" role="status"></p>' +

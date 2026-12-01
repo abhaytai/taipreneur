@@ -26,7 +26,6 @@ const PRICING = [
   { svc: "Website Development", name: "Website Development", href: "/website-development", inr: "₹9,999", usd: "≈$120", unit: "one-time", notes: ["Maintenance is optional and billed separately."], free: "We make your current site fast.", spec: [{ min: 9999 }], desc: "Fast, mobile-first websites built to rank and convert." },
   { svc: "SEO, AEO and GEO", name: "SEO / AEO / GEO", href: "/seo-geo-aeo", inr: "₹9,999/month", usd: "≈$120/mo", unit: "", notes: [], free: "A list of fixes your site needs.", spec: [{ min: 9999, mon: true }], desc: "Monthly SEO, answer engine and generative engine optimization." },
   { svc: "Digital Marketing", name: "Digital Marketing", href: "/digital-marketing", inr: "₹9,999/month + your own ad budget", usd: "≈$120/mo + ad spend", unit: "", notes: ["The ad budget is paid by you directly to the ad platforms."], free: "An ads and lead-tracking check.", spec: [{ min: 9999, mon: true }], desc: "Google, Meta and YouTube campaigns managed against cost per lead." },
-  { svc: "WhatsApp CRM Agent", name: "WhatsApp CRM Agent", href: "/ai-automation", inr: "₹24,999 setup + ₹4,999/month", usd: "≈$300 + $60/mo", unit: "", notes: ["The client pays WhatsApp, BSP and Meta fees directly."], free: "We set up your Meta Business Verification.", spec: [{ min: 24999, label: "Setup" }, { min: 4999, mon: true, label: "Monthly" }], desc: "A WhatsApp agent that replies to enquiries, qualifies them and keeps your CRM up to date." },
   { svc: "AI Automation", name: "AI Automation", href: "/ai-automation", inr: "₹14,999 per workflow", usd: "≈$180 per workflow, then $120/mo", unit: "one-time, then ₹9,999/month", notes: [], free: "A look at what in your business can be automated, plus a free report.", spec: [{ min: 14999, label: "Per workflow" }, { min: 9999, mon: true, label: "Monthly, after the one-time workflow" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
   { svc: "Build MVP in 30 Days", name: "Build MVP in 30 Days", href: "/build-mvp-in-30-days", inr: "₹49,999", usd: "≈$600", unit: "one-time, 50% upfront", notes: ["Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote."], free: "We help you finalise your pain points and USP.", spec: [{ min: 49999 }], desc: "Your startup's first working product, with one core user flow deployed in 30 days." },
 ];
@@ -38,17 +37,18 @@ const BANNER = `<div class="offer-bar" id="offer-bar"><div class="wrap offer-in"
 const PRICE_UI = {
   "Website Development": { amt: "₹9,999", per: "one-time", sub: "" },
   "SEO / AEO / GEO": { amt: "₹9,999", per: "/month", sub: "" },
-  "WhatsApp CRM Agent": { amt: "₹24,999", per: "setup", plus: "+ ₹4,999/month", sub: "" },
   "Digital Marketing": { amt: "₹9,999", per: "/month", plus: "+ your own ad budget", sub: "" },
   "AI Automation": { amt: "₹14,999", per: "per workflow", plus: "one-time, then ₹9,999/month", sub: "" },
   "Build MVP in 30 Days": { amt: "₹49,999", per: "one-time", sub: "50% upfront" },
 };
 for (const x of PRICING) Object.assign(x, PRICE_UI[x.name]);
-const pricingCards = (full) => PRICING.map((x) => {
+const WAITLIST = "https://wa.me/918084630858?text=" + encodeURIComponent("Hi Taipreneur, please add me to the AI Appointment Setter waitlist.");
+const SOON_CARD = `<article class="price-card price-soon"><h3>AI Appointment Setter</h3><p class="p-from">Coming soon</p><p class="p-line"><span class="p-amt">Waitlist open</span></p><ul class="p-notes"><li>Generating enquiries and turning them into booked appointments.</li></ul><div class="p-fill"></div><a class="p-go" href="${WAITLIST}" target="_blank" rel="noopener">Join the waitlist &rarr;</a></article>`;
+const pricingCards = (full) => { const cards = PRICING.map((x) => {
   const inline = !x.plus;
   const sub = [x.plus, inline ? "" : `(${x.usd})`, x.sub].filter(Boolean).map(esc).join(" ");
   return `<article class="price-card"><h3><a href="${x.href}">${esc(x.name)}</a></h3><p class="p-from">Starting from</p><p class="p-line"><span class="p-amt">${esc(x.amt)}</span><span class="p-per">${x.per.startsWith("/") ? "" : " "}${esc(x.per)}</span>${inline ? ` <span class="p-usd">(${esc(x.usd)})</span>` : ""}</p>${sub ? `<p class="p-sub">${sub}</p>` : ""}${x.notes.length ? `<ul class="p-notes">${x.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : `<div class="p-fill"></div>`}${x.free ? `<p class="p-free"><span class="p-free-tag">Free</span><span>${esc(x.free)}</span></p>` : ""}${full ? `<a class="btn btn-ink p-cta" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a><a class="p-go" href="${x.href}">See what is included</a>` : `<a class="p-go" href="${x.href}">See what is included &rarr;</a>`}</article>`;
-}).join("\n");
+}); cards.splice(3, 0, SOON_CARD); return cards.join("\n"); };
 const pricingTeaser = () => `
     <section class="sec" id="pricing" style="padding-top:0">
       <div class="wrap">
@@ -70,7 +70,7 @@ ${pricingCards(true)}
 
 const PAGES = [
   {
-    slug: "website-development", kind: "Service", name: "Website Development",
+    slug: "website-development", kind: "Service", name: "Website Development", updated: "2026-12-01",
     title: "Website Development in Bangalore & India",
     description: "Fast, mobile-first websites built to rank on Google and convert visitors into enquiries. Business sites, e-commerce, web apps and mobile apps. Get a quote.",
     h1: "Website development that is built to be found and to convert",
@@ -78,6 +78,7 @@ const PAGES = [
     sections: [
       ["Free: we make your website fast", ["We test your site's speed on phone and desktop", "We fix the biggest slowdowns for you", "You get a short before-and-after speed report"], "Send us your website address and we will make it faster, free, with no obligation to hire us afterwards."],
       ["What we build", ["Business and company websites", "College and institution websites with admission enquiry flows", "Real estate listing and lead capture sites", "E-commerce stores with payments and inventory", "Web apps, dashboards and customer portals", "Android and iOS mobile apps"]],
+      ["Stacks we build on", ["Fast business sites: WordPress", "Custom sites and web apps: React or Next.js", "Backend, database and storage: Firebase, Supabase, AWS (EC2 and S3)", "Sign-in for your users: Google sign-in and similar", "We pick the simplest stack that fits what you need"]],
       ["What is included", ["Mobile-first design and fast loading", "On-page SEO foundations: titles, headings, clean URLs, sitemap, schema", "Enquiry form, WhatsApp and booking-call buttons wired to email or CRM", "Analytics and Search Console set-up", "Hosting and launch support"]],
       ["How we work", ["Discovery call to understand goals and audience", "Structure and content plan, then design", "Build, test on real devices, launch", "Measure enquiries and improve"]],
     ],
@@ -86,6 +87,7 @@ const PAGES = [
       ["Will my website rank on Google?", "We build the technical and on-page foundations that search engines need. Ranking also depends on content, competition and links, which our SEO service covers."],
       ["Can you rebuild my site without losing rankings?", "Yes. We keep existing URLs, add redirects where needed and check indexing before and after launch."],
       ["What should a business website include to get enquiries?", "A fast, mobile-friendly layout, a clear enquiry form, WhatsApp and booking-call buttons, and on-page SEO basics: titles, headings, a sitemap and schema. Analytics and Search Console should be set up from launch so you can see which pages bring enquiries."],
+      ["Which technologies do you build websites with?", "WordPress for fast business sites, and React or Next.js for custom sites and web apps. For the backend, database and storage we use Firebase, Supabase or AWS (EC2 and S3), with Google sign-in where your users need to log in. We pick the simplest stack that fits what you need."],
       ["Is a mobile-friendly website important for SEO?", "Yes. Most visitors in India browse on phones, and Google mainly uses the mobile version of a page for indexing. We build mobile-first, then test on real devices, so the site loads fast and reads well on small screens."],
       ["Do you build e-commerce websites and mobile apps?", "Yes. We build business and college websites, real estate listing sites, e-commerce stores with payments and inventory, web apps, dashboards and customer portals, and Android and iOS mobile apps. The scope and quote are agreed after a short call."],
     ],
@@ -94,12 +96,14 @@ const PAGES = [
   {
     slug: "digital-marketing", kind: "Service", name: "Digital Marketing",
     title: "Digital Marketing Agency: Google & Meta Ads",
-    description: "Google, Meta and YouTube campaigns managed against cost per lead. Digital marketing for colleges, real estate and growing businesses. Get a quote.",
-    h1: "Digital marketing managed against cost per lead",
-    lede: "We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.",
+    description: "We create ads that turn into appointments. Google, Meta and YouTube campaigns tracked end to end with Meta CAPI and Google offline conversions. Get a quote.",
+    updated: "2026-12-01",
+    h1: "We create ads that turn into appointments",
+    lede: "We run Google, Meta and YouTube campaigns, then track every enquiry from the ad to the booked appointment, so you know what each campaign really brings and what it costs.",
     sections: [
       ["Free: an ads and lead-tracking check", ["We review the Google and Meta ads you run today and the page they send people to", "We check whether each enquiry is tracked back to the ad that brought it", "You get the three biggest places you are losing leads and how to fix them"], "Tell us what you run today and we will show you where leads are lost, free."],
       ["Channels", ["Google Ads: search, display and local campaigns", "Meta Ads: Facebook and Instagram lead campaigns", "YouTube advertising and retargeting", "Content and social media to support your ads and search visibility"]],
+      ["How every ad is tracked to an appointment", ["Meta Pixel and Conversions API (CAPI) set up, so Meta sees real results", "Google Ads offline conversions with the click ID (GCLID), so Google learns which enquiries became appointments", "The source of every enquiry saved with the lead", "Booked appointments sent back to Meta and Google, so ads find more people like them"]],
       ["What you get", ["Campaign set-up with conversion tracking", "Landing pages built for enquiries", "Weekly reporting on leads, cost per lead and follow-up status", "Lead follow-up automation, so enquiries get a fast reply"]],
       ["Where it works well", ["Colleges and institutions running admission campaigns", "Real estate developers and agents generating site-visit enquiries", "Local and growing businesses that sell services"]],
     ],
@@ -137,21 +141,23 @@ const PAGES = [
     related: ["digital-marketing", "real-estate-lead-generation", "website-development"],
   },
   {
-    slug: "build-mvp-in-30-days", kind: "Service", name: "Build MVP in 30 Days",
+    slug: "build-mvp-in-30-days", kind: "Service", name: "Build MVP in 30 Days", updated: "2026-12-01",
     title: "Build Your MVP in 30 Days: Startup Development",
-    description: "Build your startup's first working product (MVP) in 30 days, working closely with you. Free session on the problems you are solving. Bangalore.",
+    description: "Build your startup's first working product (MVP) in 30 days, working closely with you. From ₹49,999. Free session on the problems you are solving. Bangalore.",
     h1: "Build your MVP from 0 to 1 in 30 days",
     lede: "This service is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.",
     sections: [
       ["Free: a session on the problems you are trying to solve", ["We go through the pain points and problems you are trying to solve", "We help you pick the one problem worth building first", "You leave with a clear next step, whether or not you work with us"], "Book a free session and we will work through your problem with you before you spend anything."],
+      ["What is included", ["One core user flow, built and deployed in 30 days", "The same stack we use for websites: React or Next.js, with Firebase, Supabase or AWS behind it, and Google sign-in if your users need to log in", "A plan you agree with us in week 1, so the scope stays fixed", "A bigger scope is quoted separately"]],
       ["Who it is for", ["First-time founders with an idea and no product yet", "Founders who have a problem to solve but have not decided what to build", "Small businesses that want to try a new product or service quickly"]],
       ["What working closely means", ["You and the builder work on the same plan, week by week", "You see the product take shape and decide what goes in", "We keep the first version small so it can be finished in 30 days"]],
-      ["How the 30 days run", ["Week 1: define the problem, the user and what the first version must do", "Week 2: build the core of the product", "Week 3: put it in front of real users and fix what they struggle with", "Week 4: finish, launch and plan what comes next"]],
+      ["How the 30 days run", ["Week 1: check who needs it, what competitors do and what makes you different, then agree the one flow to build", "Week 2: build the core of the product", "Week 3: put it in front of real users and fix what they struggle with", "Week 4: finish, launch and plan what comes next"]],
     ],
     faq: [
       ["What is an MVP?", "An MVP (minimum viable product) is the smallest working version of your product that real users can try, so you learn what they want before building more."],
       ["Can you really build it in 30 days?", "Yes, when the first version is kept small and focused on one problem. We agree the scope with you in the first week so 30 days stays realistic."],
-      ["How much does it cost?", "We quote after the free session, once we know what you are building, so you know the cost before work starts."],
+      ["How much does it cost?", "It starts from ₹49,999 (≈$600), one-time, with 50% upfront. That covers one core user flow, deployed in 30 days. A bigger scope gets a quote, and you know the cost before work starts."],
+      ["What do you build it with?", "React or Next.js for the product, with Firebase, Supabase or AWS (EC2 and S3) for the backend, database and storage, and Google sign-in where your users need to log in. We pick the simplest stack that fits your first version."],
       ["Do I need a technical background?", "No. You bring the problem and the knowledge of your users. We handle the building."],
     ],
     related: ["ai-automation", "website-development", "digital-marketing"],
@@ -347,13 +353,13 @@ const PAGES = [
   },
   {
     slug: "pricing", kind: "Page", name: "Pricing", pricing: true,
-    title: "Pricing: Websites, SEO, WhatsApp CRM, MVP",
-    description: "Simple starting prices in INR for websites, SEO, GEO and AEO, WhatsApp CRM agents, AI automation and MVPs. Free offer with each. Quote after a free call.",
+    title: "Pricing: Websites, SEO, Ads, Automation, MVP",
+    description: "Simple starting prices in INR for websites, SEO, GEO and AEO, digital marketing, AI automation and MVPs. Free offer with each. Quote after a free call.",
     h1: "Simple starting prices",
     lede: "Every service starts with something free. Final quote after a free 15-minute call.",
     sections: [],
     faq: [
-      ["How much does a WhatsApp CRM agent cost in India?", "A WhatsApp CRM agent starts from ₹24,999 setup (≈$300) plus ₹4,999 a month (≈$60/mo). You pay WhatsApp, BSP and Meta fees directly to the provider. Your final quote is given after a free 15-minute call."],
+      ["What is the AI Appointment Setter?", "It is coming soon. It is about generating enquiries and turning them into booked appointments. You can join the waitlist on WhatsApp, and pricing is shared when it launches."],
       ["How much does a website cost in India?", "Website development starts from ₹9,999 (≈$120), one-time. Maintenance is optional and billed separately. The final price depends on pages and features, and we make your current site fast for free first."],
       ["How much do SEO, AEO, GEO and digital marketing cost?", "SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo), and we send you a free list of the fixes your site needs first. Digital marketing starts from ₹9,999 a month (≈$120/mo) plus your own ad budget, paid directly to the ad platforms, and we start with a free ads and lead-tracking check."],
       ["How much does AI automation cost?", "AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), or from ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated."],
