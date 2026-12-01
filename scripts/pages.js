@@ -168,6 +168,16 @@ const PAGES = [
     h1: "About Taipreneur and Abhay Tai",
     lede: "Taipreneur helps colleges, real estate teams and growing businesses get found on Google and in AI answers, and turn enquiries into booked appointments. It is run by Abhay Tai from Bangalore, India, author of the book 369 Tai Quotes.",
     sections: [
+      ["What is Taipreneur's vision?", [], "Taipreneur is technology, AI and entrepreneurship working together. Our vision is to help businesses grow 10x faster by implementing technology, AI and an entrepreneurial mindset."],
+      ["What is Taipreneur's mission?", [], "Our mission is to help 100 businesses turn more of their enquiries into booked appointments by the end of 2027."],
+      ["What are Taipreneur's objectives?", [
+        "Get you leads fast with paid ads: we run Google and Meta ads built to bring enquiries that become customers, not just form fills, and send real outcomes back to the ad platforms so the budget follows what works.",
+        "Get you leads for free with SEO and AEO: answer-first pages, FAQs and structured data, so your business shows up in Google and is cited in AI answers.",
+        "Answer every lead in minutes: WhatsApp comes first. An AI assistant replies from your approved facts only and hands over to a person when it does not know.",
+        "Follow up until they book: one follow-up plan across channels. WhatsApp today, then AI calling, email and messaging as they are added. The next channel depends on how the lead behaves, a \"no\" stops every channel, and you approve anything risky such as prices or commitments.",
+        "Show that it works: we count booked appointments per 100 leads, confirmed by you, and publish a case study for every client who agrees.",
+        "Reach 100 businesses helped by the end of 2027."
+      ]],
       ["Who runs it", ["Abhay Tai is an AI and automation consultant based in Bangalore, with a B.Tech in Mechanical Engineering from NIT Karnataka, Surathkal (2026).", "Abhay is the author of 369 Tai Quotes, a book of 369 original quotes (ISBN 978-93-344-8464-9, published 30 September 2026). Book website: [369.taipreneur.com](https://369.taipreneur.com).", "He works directly on every project: strategy, campaigns, websites and automation.", "He works with clients in India and the United States."]],
       ["What he has done", ["Ran SEO, GEO, AEO and Google and Meta advertising for three colleges, managing over INR 6 lakh of ad spend.", "Built a lead-tracking setup that sends enquiries and offline conversions back to Google and Meta, with an automated WhatsApp reply.", "Built lead capture and WhatsApp qualification that pulls enquiries from property portals into a CRM for a real estate firm.", "Built NITKSTAR, a search and question-answering platform adopted by the NITK Alumni Association for over 1,000 alumni.", "Builds websites and automation for AlphaBetChess, a chess education business in the United States."]],
       ["How we work", ["Every project starts with a free 15-minute call.", "You get a clear plan and a fixed quote in writing.", "We report on enquiries and cost per lead, not just clicks."]],
