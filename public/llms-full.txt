@@ -638,10 +638,10 @@ Every service starts with something free. Final quote after a free 15-minute cal
 ### Starting prices (INR; USD is approximate)
 - Website Development: from ₹9,999, one-time (≈$120). Maintenance is optional and billed separately. Free first: We make your current site fast.
 - SEO / AEO / GEO: from ₹9,999/month (≈$120/mo). Free first: A list of fixes your site needs.
-- WhatsApp CRM Agent: from ₹24,999 setup + ₹4,999/month (≈$300 + $60/mo). The client pays WhatsApp, BSP and Meta fees directly.
-- AI Automation: per workflow: from ₹14,999 per workflow, one-time (≈$180 per workflow). Free first: A look at what in your business can be automated.
-- AI Automation: monthly: from ₹9,999/month (≈$120/mo). Free first: A look at what in your business can be automated.
-- Build MVP in 30 Days: from ₹49,999, one-time, 50% upfront (≈$600). Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote. Free first: A session on the problems you're solving.
+- WhatsApp CRM Agent: from ₹24,999 setup + ₹4,999/month (≈$300 + $60/mo). The client pays WhatsApp, BSP and Meta fees directly. Free first: We set up your Meta Business Verification.
+- AI Automation: per workflow: from ₹14,999 per workflow, one-time (≈$180 per workflow). Free first: A look at what in your business can be automated, plus a free report.
+- AI Automation: monthly: from ₹9,999/month (≈$120/mo). Free first: A look at what in your business can be automated, plus a free report.
+- Build MVP in 30 Days: from ₹49,999, one-time, 50% upfront (≈$600). Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote. Free first: We help you finalise your pain points and USP.
 - Starting prices. Third-party costs (ads, hosting, WhatsApp/Meta fees, AI API usage) are paid by the client.
 - USD is approximate. Final invoice in INR or USD, as agreed.
 
