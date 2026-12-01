@@ -30,12 +30,12 @@
       "destination": "/ai-automation/index.html"
     },
     {
-      "source": "/30-days-startups",
-      "destination": "/30-days-startups/index.html"
+      "source": "/build-mvp-in-30-days",
+      "destination": "/build-mvp-in-30-days/index.html"
     },
     {
-      "source": "/30-days-startups/",
-      "destination": "/30-days-startups/index.html"
+      "source": "/build-mvp-in-30-days/",
+      "destination": "/build-mvp-in-30-days/index.html"
     },
     {
       "source": "/seo-geo-aeo",
