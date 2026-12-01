@@ -49,6 +49,15 @@ A: We build the technical and on-page foundations that search engines need. Rank
 Q: Can you rebuild my site without losing rankings?
 A: Yes. We keep existing URLs, add redirects where needed and check indexing before and after launch.
 
+Q: What should a business website include to get enquiries?
+A: A fast, mobile-friendly layout, a clear enquiry form, WhatsApp and booking-call buttons, and on-page SEO basics: titles, headings, a sitemap and schema. Analytics and Search Console should be set up from launch so you can see which pages bring enquiries.
+
+Q: Is a mobile-friendly website important for SEO?
+A: Yes. Most visitors in India browse on phones, and Google mainly uses the mobile version of a page for indexing. We build mobile-first, then test on real devices, so the site loads fast and reads well on small screens.
+
+Q: Do you build e-commerce websites and mobile apps?
+A: Yes. We build business and college websites, real estate listing sites, e-commerce stores with payments and inventory, web apps, dashboards and customer portals, and Android and iOS mobile apps. The scope and quote are agreed after a short call.
+
 ## Digital marketing managed against cost per lead
 URL: https://taipreneur.com/digital-marketing
 Updated: 2026-12-01
@@ -84,6 +93,15 @@ A: Paid campaigns can start producing enquiries within days of launch, then impr
 
 Q: Do you combine ads with SEO?
 A: Yes. Ads bring leads now while SEO, GEO and AEO build lasting organic visibility.
+
+Q: Which is better for leads, Google Ads or Meta Ads?
+A: Google Ads reaches people already searching for what you offer. Meta Ads puts your offer in front of people likely to want it before they search. Many businesses start with one, compare cost per lead, then shift budget to whichever brings better-quality enquiries.
+
+Q: What is cost per lead and why does it matter?
+A: Cost per lead is what you pay in ad spend for each enquiry. It shows which campaigns work, but only if you also track how many enquiries become booked calls or customers. We set up conversion tracking so Google and Meta learn which leads were worth having.
+
+Q: How much should I spend on ads each month?
+A: It depends on your market's cost per lead and how many enquiries you need. Start with a controlled budget, judge results by enquiries and bookings rather than clicks or views, and scale only what pays back. We explain the numbers on a free call.
 
 ## AI automation so no enquiry goes unanswered
 URL: https://taipreneur.com/ai-automation
@@ -122,6 +140,18 @@ A: We use access-controlled accounts and only the data a workflow needs. We expl
 Q: Can this work with my ad campaigns?
 A: Yes. Leads from Google and Meta ads can flow straight into your follow-up automation.
 
+Q: What can AI automate in a small business?
+A: Lead capture from forms and ads, instant WhatsApp and email follow-up, CRM updates, call and visit booking, reminders and reporting. These are repetitive steps where a missed or late reply costs you enquiries. Decisions that need judgement stay with your team.
+
+Q: Can AI reply to WhatsApp enquiries automatically?
+A: Yes, with limits. AI can answer common questions, qualify the enquiry and book a call, and it should hand uncertain chats to your staff. WhatsApp also restricts repeated messages to people who never replied, so follow-up must stop when someone says no.
+
+Q: Will AI automation replace my sales or front-desk team?
+A: No. It handles the first reply, follow-up and booking so enquiries are not missed, especially at night and on weekends. Your team takes over the conversations that need judgement, such as pricing, objections and visits.
+
+Q: How much does AI automation cost?
+A: There are two bills: the one-time build, and monthly running costs such as WhatsApp messages, AI usage, CRM and support. We list both in the quote after a free 15-minute call, so you know the full cost before work starts.
+
 ## SEO, GEO and AEO: be found on Google and in AI answers
 URL: https://taipreneur.com/seo-geo-aeo
 Updated: 2026-12-01
@@ -158,6 +188,18 @@ A: Technical fixes can help within weeks. Meaningful organic growth usually take
 
 Q: Can you guarantee first-page ranking?
 A: No honest agency can. We commit to the work, clear reporting and improving the signals that drive rankings and citations.
+
+Q: How do I get my business recommended by ChatGPT?
+A: Let AI crawlers read your site, state your services, location and contact details as plain text, and answer common customer questions on dedicated pages with structured data. Mentions on other trusted sites help too. Nobody can guarantee inclusion in AI answers.
+
+Q: Does SEO still matter now that AI assistants answer questions?
+A: Yes. Assistants with web search read pages from the open web, and Google says a page must be indexed to appear in its AI answers. Good SEO makes your pages findable, and GEO and AEO make them easier to quote.
+
+Q: What is llms.txt and do I need one?
+A: llms.txt is a plain text file at yoursite.com/llms.txt that lists your key pages for AI assistants. It is cheap to add and clear to read, but no assistant promises to use it, so treat it as a small extra, not a substitute for good content.
+
+Q: What is schema markup and why does it matter?
+A: Schema markup is code that labels the facts on your page, such as your business name, services, FAQs and dates, so search engines and AI assistants can read them reliably. It must match the visible text. It helps understanding but does not guarantee rankings.
 
 ## Turn college admission enquiries into booked counselling calls
 URL: https://taipreneur.com/education-digital-marketing

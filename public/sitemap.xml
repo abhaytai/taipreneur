@@ -89,7 +89,7 @@
 <!-- blog:start -->
   <url>
     <loc>https://taipreneur.com/blog</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -173,7 +173,7 @@
 
   <url>
     <loc>https://taipreneur.com/builders-brokers-recommended-by-ai</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
