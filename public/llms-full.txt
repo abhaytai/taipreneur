@@ -17,6 +17,12 @@ Fast, mobile-first websites built to rank on Google and convert visitors into en
 
 A website is only useful if people can find it and then take action. We build fast, mobile-first sites with clean code, proper search structure and a clear path to an enquiry or booking.
 
+### Free: we make your website fast
+Send us your website address and we will make it faster, free, with no obligation to hire us afterwards.
+- We test your site's speed on phone and desktop
+- We fix the biggest slowdowns for you
+- You get a short before-and-after speed report
+
 ### What we build
 - Business and company websites
 - College and institution websites with admission enquiry flows
@@ -66,6 +72,12 @@ Google, Meta and YouTube campaigns managed against cost per lead. Digital market
 
 We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.
 
+### Free: an ads and lead-tracking check
+Tell us what you run today and we will show you where leads are lost, free.
+- We review the Google and Meta ads you run today and the page they send people to
+- We check whether each enquiry is tracked back to the ad that brought it
+- You get the three biggest places you are losing leads and how to fix them
+
 ### Channels
 - Google Ads: search, display and local campaigns
 - Meta Ads: Facebook and Instagram lead campaigns
@@ -111,6 +123,12 @@ Automate lead capture, follow-up, CRM updates and reporting with AI and workflow
 
 Most businesses lose leads to slow replies and manual follow-up. We connect your forms, WhatsApp, email, CRM and calendar so every enquiry is captured, answered and tracked automatically.
 
+### Free: find out what you can automate
+Tell us how your business runs and we will show you what can be automated, free.
+- A short call about how enquiries, follow-ups and reports run in your business today
+- You get a list of the tasks that can be automated, ranked by time saved
+- You get a plain-language outline of how each one would work
+
 ### What we automate
 - Lead capture from website forms, ads and WhatsApp into one place
 - Instant acknowledgement and scheduled follow-ups by email or WhatsApp
@@ -152,6 +170,50 @@ A: No. It handles the first reply, follow-up and booking so enquiries are not mi
 Q: How much does AI automation cost?
 A: There are two bills: the one-time build, and monthly running costs such as WhatsApp messages, AI usage, CRM and support. We list both in the quote after a free 15-minute call, so you know the full cost before work starts.
 
+## Build your MVP from 0 to 1 in 30 days
+URL: https://taipreneur.com/build-mvp-in-30-days
+Updated: 2026-12-01
+
+Build your startup's first working product (MVP) in 30 days, working closely with you. Free session on the problems you are solving. Bangalore.
+
+This service is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.
+
+### Free: a session on the problems you are trying to solve
+Book a free session and we will work through your problem with you before you spend anything.
+- We go through the pain points and problems you are trying to solve
+- We help you pick the one problem worth building first
+- You leave with a clear next step, whether or not you work with us
+
+### Who it is for
+- First-time founders with an idea and no product yet
+- Founders who have a problem to solve but have not decided what to build
+- Small businesses that want to try a new product or service quickly
+
+### What working closely means
+- You and the builder work on the same plan, week by week
+- You see the product take shape and decide what goes in
+- We keep the first version small so it can be finished in 30 days
+
+### How the 30 days run
+- Week 1: define the problem, the user and what the first version must do
+- Week 2: build the core of the product
+- Week 3: put it in front of real users and fix what they struggle with
+- Week 4: finish, launch and plan what comes next
+
+### Questions and answers
+
+Q: What is an MVP?
+A: An MVP (minimum viable product) is the smallest working version of your product that real users can try, so you learn what they want before building more.
+
+Q: Can you really build it in 30 days?
+A: Yes, when the first version is kept small and focused on one problem. We agree the scope with you in the first week so 30 days stays realistic.
+
+Q: How much does it cost?
+A: We quote after the free session, once we know what you are building, so you know the cost before work starts.
+
+Q: Do I need a technical background?
+A: No. You bring the problem and the knowledge of your users. We handle the building.
+
 ## SEO, GEO and AEO: be found on Google and in AI answers
 URL: https://taipreneur.com/seo-geo-aeo
 Updated: 2026-12-01
@@ -159,6 +221,12 @@ Updated: 2026-12-01
 SEO for Google, GEO for AI assistants like ChatGPT and Gemini, AEO for answer boxes and voice. Organic leads for colleges and real estate.
 
 People now find businesses in three places: Google results, AI assistants and answer boxes. We improve your visibility in all three so organic enquiries keep coming without paying for every click.
+
+### Free: the SEO and AEO fixes your site needs
+Send us your website address and we will send back the list of fixes, free.
+- We check your titles, headings, speed, structured data, indexing and how ready your pages are for AI answers
+- You get a prioritised list of the issues, in plain words
+- You can fix them yourself or ask us to do it
 
 ### SEO: Search Engine Optimization
 - Technical audit: crawling, indexing, speed and mobile

@@ -91,8 +91,8 @@ const PAGES = [
   },
   {
     slug: "build-mvp-in-30-days", kind: "Service", name: "Build MVP in 30 Days",
-    title: "Build Your MVP in 30 Days: Startup MVP Development in Bangalore",
-    description: "Build your startup's first working product (MVP) in 30 days, working closely with the founder. Free session on the problems you are trying to solve. Taipreneur, Bangalore.",
+    title: "Build Your MVP in 30 Days: Startup Development",
+    description: "Build your startup's first working product (MVP) in 30 days, working closely with you. Free session on the problems you are solving. Bangalore.",
     h1: "Build your MVP from 0 to 1 in 30 days",
     lede: "This service is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.",
     sections: [
