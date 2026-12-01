@@ -178,7 +178,7 @@ const PAGES = [
         "Show that it works: we count booked appointments per 100 leads, confirmed by you, and publish a case study for every client who agrees.",
         "Reach 100 businesses helped by the end of 2027."
       ]],
-      ["Who runs it", ["Abhay Tai is an AI and automation consultant based in Bangalore, with a B.Tech in Mechanical Engineering from NIT Karnataka, Surathkal (2026).", "Abhay is the former founder of Synkerr.", "Abhay is the author of 369 Tai Quotes, a book of 369 original quotes (ISBN 978-93-344-8464-9, published 30 September 2026). Book website: [369.taipreneur.com](https://369.taipreneur.com).", "He works directly on every project: strategy, campaigns, websites and automation.", "He works with clients in India and the United States."]],
+      ["Who runs it", ["Abhay Tai is an AI and automation consultant based in Bangalore, with a B.Tech in Mechanical Engineering from NIT Karnataka, Surathkal (2026).", "Abhay is the former founder of Synkerr.", "Abhay is the author of 369 Tai Quotes, a book of 369 original quotes (ISBN 978-93-344-8464-9, published 30 September 2026). Book website: [369.taipreneur.com](https://369.taipreneur.com).", "He works directly on every project: strategy, campaigns, websites and automation.", "He works with clients in India and the United States."], "", {"src": "/img/abhay-tai-nitk-convocation.jpg", "alt": "Abhay Tai holding his degree folder in front of the main building at NIT Karnataka, Surathkal", "caption": "Abhay Tai at the NIT Karnataka, Surathkal convocation, with his B.Tech degree in Mechanical Engineering (2026).", "w": 900, "h": 1200}],
       ["What he has done", ["Ran SEO, GEO, AEO and Google and Meta advertising for three colleges, managing over INR 6 lakh of ad spend.", "Built a lead-tracking setup that sends enquiries and offline conversions back to Google and Meta, with an automated WhatsApp reply.", "Built lead capture and WhatsApp qualification that pulls enquiries from property portals into a CRM for a real estate firm.", "Built NITKSTAR, a search and question-answering platform adopted by the NITK Alumni Association for over 1,000 alumni.", "Builds websites and automation for AlphaBetChess, a chess education business in the United States."]],
       ["How we work", ["Every project starts with a free 15-minute call.", "You get a clear plan and a fixed quote in writing.", "We report on enquiries and cost per lead, not just clicks."]],
       ["Find us", ["LinkedIn: linkedin.com/in/taipreneur", "GitHub: github.com/abhaytai", "Book: [369.taipreneur.com](https://369.taipreneur.com)", "Email: tai@taipreneur.com", "WhatsApp: +91 80846 30858"]],
@@ -322,11 +322,12 @@ const blockId = (h) => (h.match(/^(SEO|GEO|AEO):/) || [])[1];
 function render(p) {
   const url = `https://taipreneur.com/${p.slug}`;
   const md = (t) => esc(t).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+|\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
-  const sections = p.sections.map(([h, items, answer]) => {
+  const sections = p.sections.map(([h, items, answer, fig]) => {
     const id = blockId(h);
+    const figure = fig ? `<figure class="photo"><img src="${fig.src}" alt="${esc(fig.alt)}" width="${fig.w}" height="${fig.h}" loading="lazy" decoding="async"><figcaption>${esc(fig.caption)}</figcaption></figure>` : "";
     const ans = answer ? `<p class="short-answer">${md(answer)}</p>` : "";
     const list = items.length ? `<ul>${items.map((i) => `<li>${md(i)}</li>`).join("")}</ul>` : "";
-    return `<section class="block"${id ? ` id="${id.toLowerCase()}"` : ""}><h2>${esc(h)}</h2>${ans}${list}</section>`;
+    return `<section class="block"${id ? ` id="${id.toLowerCase()}"` : ""}><h2>${esc(h)}</h2>${ans}${figure}${list}</section>`;
   }).join("\n");
   const facts = p.facts ? `<section class="block facts" id="facts"><h2>Facts at a glance</h2><dl class="facts-list">${FACTS.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></section>` : "";
   const cards = p.cards ? `<section class="block"><h2>${p.brochure ? "Featured projects" : "Projects"}</h2><div class="work">${p.cards.map((c) => `<div class="job"><h3>${esc(c[0])}</h3><span class="sector">${esc(c[1])}</span><div class="scope">${c[2].map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div></div>`).join("")}</div></section>` : "";
