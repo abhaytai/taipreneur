@@ -40,12 +40,20 @@ p{margin:0 0 1em}
 .nav{display:flex;align-items:center;gap:26px}
 .nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
 .nav a:hover{color:var(--blue)}
+.dd{position:relative;padding-block:10px}
+.dd-menu{display:none;position:absolute;top:100%;left:-14px;min-width:232px;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 12px 32px rgba(11,26,51,.12)}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:flex}
+.dd-menu a{padding:9px 12px;border-radius:8px;white-space:nowrap}
+.dd-menu a:hover{background:var(--paper,#f4f7fb)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:600 15px var(--f-body);color:var(--ink);cursor:pointer}
 @media (max-width:900px){
   .menu-btn{display:block}
   .nav{position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--white);border-bottom:1px solid var(--line);padding:8px var(--gutter) 18px;display:none}
   .nav.open{display:flex}
   .nav a{padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}
+  .dd{padding-block:0}
+  .dd-menu{display:flex;position:static;border:0;box-shadow:none;padding:0 0 0 16px;min-width:0}
+  .dd-menu a{padding:10px 0;font-size:15px;color:var(--muted);border-radius:0;white-space:normal}
   .nav .btn{margin-top:14px;text-align:center;border-bottom:0}
 }
 

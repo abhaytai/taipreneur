@@ -275,7 +275,15 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
 <a class="mark" href="/" aria-label="Taipreneur home"><span class="t">TAI</span><span class="p">PRENEUR</span></a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
-<nav class="nav" id="nav" aria-label="Main"><a href="/#services">Services</a><a href="/projects">Work</a><a href="/#sectors">Sectors</a><a href="/blog">Blog</a><a href="/#contact">Contact</a><a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free call</a></nav>
+<nav class="nav" id="nav" aria-label="Main">
+<div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a></div></div>
+<div class="dd"><a href="/#sectors">Sectors</a><div class="dd-menu"><a href="/education-digital-marketing">For colleges</a><a href="/real-estate-lead-generation">For real estate</a></div></div>
+<a href="/projects">Work</a>
+<a href="/about">About</a>
+<div class="dd"><a href="/blog">Resources</a><div class="dd-menu"><a href="/blog">Blog</a><a href="/faq">FAQ</a><a href="/ai-tools">369 AI Tools</a><a href="/brochure">Brochure</a></div></div>
+<a href="/#contact">Contact</a>
+<a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free call</a>
+</nav>
 </div></header>`;
 
 const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
