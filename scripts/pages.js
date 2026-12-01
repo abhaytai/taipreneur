@@ -27,6 +27,7 @@ const PAGES = [
     h1: "Website development that is built to be found and to convert",
     lede: "A website is only useful if people can find it and then take action. We build fast, mobile-first sites with clean code, proper search structure and a clear path to an enquiry or booking.",
     sections: [
+      ["Free: we make your website fast", ["We test your site's speed on phone and desktop", "We fix the biggest slowdowns for you", "You get a short before-and-after speed report"], "Send us your website address and we will make it faster, free, with no obligation to hire us afterwards."],
       ["What we build", ["Business and company websites", "College and institution websites with admission enquiry flows", "Real estate listing and lead capture sites", "E-commerce stores with payments and inventory", "Web apps, dashboards and customer portals", "Android and iOS mobile apps"]],
       ["What is included", ["Mobile-first design and fast loading", "On-page SEO foundations: titles, headings, clean URLs, sitemap, schema", "Enquiry form, WhatsApp and booking-call buttons wired to email or CRM", "Analytics and Search Console set-up", "Hosting and launch support"]],
       ["How we work", ["Discovery call to understand goals and audience", "Structure and content plan, then design", "Build, test on real devices, launch", "Measure enquiries and improve"]],
@@ -45,6 +46,7 @@ const PAGES = [
     h1: "Digital marketing managed against cost per lead",
     lede: "We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.",
     sections: [
+      ["Free: an ads and lead-tracking check", ["We review the Google and Meta ads you run today and the page they send people to", "We check whether each enquiry is tracked back to the ad that brought it", "You get the three biggest places you are losing leads and how to fix them"], "Tell us what you run today and we will show you where leads are lost, free."],
       ["Channels", ["Google Ads: search, display and local campaigns", "Meta Ads: Facebook and Instagram lead campaigns", "YouTube advertising and retargeting", "Content and social media to support your ads and search visibility"]],
       ["What you get", ["Campaign set-up with conversion tracking", "Landing pages built for enquiries", "Weekly reporting on leads, cost per lead and follow-up status", "Lead follow-up automation, so enquiries get a fast reply"]],
       ["Where it works well", ["Colleges and institutions running admission campaigns", "Real estate developers and agents generating site-visit enquiries", "Local and growing businesses that sell services"]],
@@ -63,6 +65,7 @@ const PAGES = [
     h1: "AI automation so no enquiry goes unanswered",
     lede: "Most businesses lose leads to slow replies and manual follow-up. We connect your forms, WhatsApp, email, CRM and calendar so every enquiry is captured, answered and tracked automatically.",
     sections: [
+      ["Free: find out what you can automate", ["A short call about how enquiries, follow-ups and reports run in your business today", "You get a list of the tasks that can be automated, ranked by time saved", "You get a plain-language outline of how each one would work"], "Tell us how your business runs and we will show you what can be automated, free."],
       ["What we automate", ["Lead capture from website forms, ads and WhatsApp into one place", "Instant acknowledgement and scheduled follow-ups by email or WhatsApp", "Appointment booking and reminders", "CRM updates and team notifications", "Daily and weekly reports"]],
       ["AI assistants", ["Chat assistants that answer common questions and qualify enquiries", "Draft replies and summaries your team can review", "Hand-off to a person when a lead is ready"]],
       ["Our approach", ["Map your current lead journey and find the drop-offs", "Automate the repeatable steps first", "Keep a human in the loop for anything that matters", "Measure response time and conversion"]],
@@ -75,12 +78,33 @@ const PAGES = [
     related: ["digital-marketing", "real-estate-lead-generation", "website-development"],
   },
   {
+    slug: "30-days-startups", kind: "Service", name: "30 Days Startups",
+    title: "30 Days Startups: Build Your MVP from 0 to 1 in 30 Days",
+    description: "Build your startup's first working product (MVP) in 30 days, working closely with the founder. Free session on the problems you are trying to solve. Taipreneur, Bangalore.",
+    h1: "Build your MVP from 0 to 1 in 30 days",
+    lede: "30 Days Startups is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.",
+    sections: [
+      ["Free: a session on the problems you are trying to solve", ["We go through the pain points and problems you are trying to solve", "We help you pick the one problem worth building first", "You leave with a clear next step, whether or not you work with us"], "Book a free session and we will work through your problem with you before you spend anything."],
+      ["Who it is for", ["First-time founders with an idea and no product yet", "Founders who have a problem to solve but have not decided what to build", "Small businesses that want to try a new product or service quickly"]],
+      ["What working closely means", ["You and the builder work on the same plan, week by week", "You see the product take shape and decide what goes in", "We keep the first version small so it can be finished in 30 days"]],
+      ["How the 30 days run", ["Week 1: define the problem, the user and what the first version must do", "Week 2: build the core of the product", "Week 3: put it in front of real users and fix what they struggle with", "Week 4: finish, launch and plan what comes next"]],
+    ],
+    faq: [
+      ["What is an MVP?", "An MVP (minimum viable product) is the smallest working version of your product that real users can try, so you learn what they want before building more."],
+      ["Can you really build it in 30 days?", "Yes, when the first version is kept small and focused on one problem. We agree the scope with you in the first week so 30 days stays realistic."],
+      ["How much does it cost?", "We quote after the free session, once we know what you are building, so you know the cost before work starts."],
+      ["Do I need a technical background?", "No. You bring the problem and the knowledge of your users. We handle the building."],
+    ],
+    related: ["ai-automation", "website-development", "digital-marketing"],
+  },
+  {
     slug: "seo-geo-aeo", kind: "Service", name: "SEO, GEO & AEO",
     title: "SEO, GEO & AEO Services: Rank on Google and in AI Answers",
     description: "SEO for Google, GEO for AI assistants like ChatGPT and Gemini, and AEO for answer boxes and voice. Organic lead generation for colleges, real estate and businesses.",
     h1: "SEO, GEO and AEO: be found on Google and in AI answers",
     lede: "People now find businesses in three places: Google results, AI assistants and answer boxes. We improve your visibility in all three so organic enquiries keep coming without paying for every click.",
     sections: [
+      ["Free: the SEO and AEO fixes your site needs", ["We check your titles, headings, speed, structured data, indexing and how ready your pages are for AI answers", "You get a prioritised list of the issues, in plain words", "You can fix them yourself or ask us to do it"], "Send us your website address and we will send back the list of fixes, free."],
       ["SEO: Search Engine Optimization", ["Technical audit: crawling, indexing, speed and mobile", "Keyword and page plan around what your customers search", "On-page content, titles, headings and internal links", "Local SEO and Google Business Profile", "Link building from real, relevant sources"]],
       ["GEO: Generative Engine Optimization", ["Clear, quotable facts about your business that AI systems can cite", "Consistent business details across the web", "llms.txt and well-structured pages for AI crawlers", "Monitoring where AI assistants mention you or your competitors"]],
       ["AEO: Answer Engine Optimization", ["Question-and-answer content that wins featured snippets and voice answers", "FAQ, Organization, Service and Article schema markup", "Short direct answers at the top of key pages"]],
@@ -276,7 +300,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <a class="mark" href="/" aria-label="Taipreneur home"><span class="t">TAI</span><span class="p">PRENEUR</span></a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
 <nav class="nav" id="nav" aria-label="Main">
-<div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a></div></div>
+<div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a><a href="/30-days-startups">30 Days Startups</a></div></div>
 <div class="dd"><a href="/#sectors">Sectors</a><div class="dd-menu"><a href="/education-digital-marketing">For colleges</a><a href="/real-estate-lead-generation">For real estate</a></div></div>
 <a href="/projects">Work</a>
 <a href="/about">About</a>
@@ -288,7 +312,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 
 const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
 <div><a class="mark" href="/"><span class="t">TAI</span><span class="p">PRENEUR</span></a><p style="margin-top:14px;max-width:34ch">Websites, digital marketing, AI automation, SEO, GEO and AEO. Bangalore, India.</p><div class="foot-social" aria-label="Taipreneur on social media"><a href="https://www.linkedin.com/in/taipreneur/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/taipreneur/" rel="me noopener" target="_blank">Instagram</a><a href="https://x.com/taipreneur" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@taipreneur" rel="me noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/taipreneur/" rel="me noopener" target="_blank">Facebook</a><a href="https://www.reddit.com/r/taipreneur/" rel="me noopener" target="_blank">Reddit</a><a href="https://github.com/abhaytai" rel="me noopener" target="_blank">GitHub</a></div></div>
-<div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li><li><a href="/30-days-startups">30 Days Startups</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/faq">FAQ</a></li><li><a href="/projects">Projects</a></li><li><a href="/education-digital-marketing">For colleges</a></li><li><a href="/real-estate-lead-generation">For real estate</a></li><li><a href="/brochure">Brochure</a></li><li><a href="/blog">Blog</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:tai@taipreneur.com">tai@taipreneur.com</a></li><li><a href="${WA}">+91 80846 30858</a></li></ul></div>
 </div><span class="foot-giant" aria-hidden="true"><span class="t">TAI</span>PRENEUR</span><div class="foot-base"><span>© 2026 Taipreneur Agency</span><span>Bangalore, India</span></div></div></footer>`;
