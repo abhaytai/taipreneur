@@ -35,6 +35,20 @@ const priceLine = (x) => `from ${x.inr}${x.unit ? ", " + x.unit : ""} (${x.usd})
 const BANNER = `<div class="offer-bar" id="offer-bar"><div class="wrap offer-in"><span class="offer-tag"><span class="spark" aria-hidden="true">&#10022;</span> Christmas offer</span><span class="offer-text"><b>7-day free pilot.</b> One-to-one with the founder.</span><span class="offer-urg"><b>Ends 31 Dec 2026</b></span><a class="offer-cta" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call &rarr;</a></div></div>
 <script>(function(){var b=document.getElementById("offer-bar");if(b&&Date.now()>Date.UTC(2026,11,31,18,29,59))b.remove();})();</script>
 `;
+const PRICE_UI = {
+  "Website Development": { amt: "₹9,999", per: "one-time", sub: "" },
+  "SEO / AEO / GEO": { amt: "₹9,999", per: "/month", sub: "" },
+  "WhatsApp CRM Agent": { amt: "₹24,999", per: "setup", plus: "+ ₹4,999/month", sub: "" },
+  "AI Automation: per workflow": { amt: "₹14,999", per: "per workflow", sub: "one-time" },
+  "AI Automation: monthly": { amt: "₹9,999", per: "/month", sub: "" },
+  "Build MVP in 30 Days": { amt: "₹49,999", per: "one-time", sub: "50% upfront" },
+};
+for (const x of PRICING) Object.assign(x, PRICE_UI[x.name]);
+const pricingCards = (full) => PRICING.map((x) => {
+  const inline = !x.plus;
+  const sub = [x.plus, inline ? "" : `(${x.usd})`, x.sub].filter(Boolean).map(esc).join(" ");
+  return `<article class="price-card"><h3><a href="${x.href}">${esc(x.name)}</a></h3><p class="p-from">Starting from</p><p class="p-line"><span class="p-amt">${esc(x.amt)}</span><span class="p-per">${x.per.startsWith("/") ? "" : " "}${esc(x.per)}</span>${inline ? ` <span class="p-usd">(${esc(x.usd)})</span>` : ""}</p>${sub ? `<p class="p-sub">${sub}</p>` : ""}${x.notes.length ? `<ul class="p-notes">${x.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : `<div class="p-fill"></div>`}${x.free ? `<p class="p-free"><span class="p-free-tag">Free</span><span>${esc(x.free)}</span></p>` : ""}${full ? `<a class="btn btn-ink p-cta" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a><a class="p-go" href="${x.href}">See what is included</a>` : `<a class="p-go" href="${x.href}">See what is included &rarr;</a>`}</article>`;
+}).join("\n");
 const pricingTeaser = () => `
     <section class="sec" id="pricing" style="padding-top:0">
       <div class="wrap">
@@ -42,18 +56,17 @@ const pricingTeaser = () => `
           <h2>Simple starting prices.</h2>
           <p class="lead">Every service starts with something free. Final quote after a free 15-minute call.</p>
         </div>
-        <ul class="price-list">
-${PRICING.map((x) => `          <li><a href="${x.href}"><span class="pl-name">${esc(x.name)}</span><span class="pl-price"><small>from</small> ${esc(x.inr)}${x.unit ? ` <em>${esc(x.unit)}</em>` : ""} <span class="pl-usd">(${esc(x.usd)})</span></span>${x.free ? `<span class="pl-free"><b>Free:</b> ${esc(x.free)}</span>` : ""}</a></li>`).join("\n")}
-        </ul>
-        <p class="small">${PRICE_FOOT.map(esc).join(" ")}</p>
+        <div class="price-grid">
+${pricingCards(false)}
+        </div>
+        <div class="p-foot">${PRICE_FOOT.map((f) => `<p>${esc(f)}</p>`).join("")}</div>
         <div class="btns"><a class="btn btn-ink" href="/pricing">See full pricing</a><a class="btn btn-line" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a></div>
       </div>
     </section>
 `;
-const pricingBody = () => `<section class="block price-sec" id="prices"><h2>Starting prices</h2><p class="short-answer">Prices start from the amounts below. Your final quote depends on scope and is given after a free 15-minute call.</p><div class="price-grid">
-${PRICING.map((x) => `<article class="price-card"><h3><a href="${x.href}">${esc(x.name)}</a></h3><p class="p-from">Starting from</p><p class="p-amt">${esc(x.inr)}</p><p class="p-sub">${x.unit ? esc(x.unit) + " · " : ""}<span class="p-usd">${esc(x.usd)}</span></p>${x.notes.length ? `<ul class="p-notes">${x.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${x.free ? `<p class="p-free"><b>Free first:</b> ${esc(x.free)}</p>` : ""}<a class="p-go" href="${x.href}">What is included &rarr;</a></article>`).join("\n")}
-</div><div class="p-foot">${PRICE_FOOT.map((f) => `<p>${esc(f)}</p>`).join("")}</div>
-<div class="btns"><a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a></div></section>`;
+const pricingBody = () => `<section class="block price-sec" id="prices"><h2 class="vh">Starting prices</h2><div class="price-grid">
+${pricingCards(true)}
+</div><div class="p-foot">${PRICE_FOOT.map((f) => `<p>${esc(f)}</p>`).join("")}</div></section>`;
 
 const PAGES = [
   {
@@ -514,12 +527,12 @@ function render(p) {
 <body>
 ${p.pricing ? BANNER : ""}${HEADER}
 <main id="main">
-<div class="wrap page-hero">
+<div class="wrap page-hero${p.pricing ? " pg-compact" : ""}">
 <p class="crumbs"><a href="/">Home</a> / ${esc(p.name)}</p>
 <h1>${esc(p.h1)}</h1>
 <p class="lead">${esc(p.lede)}</p>
 ${byline}
-<div class="btns">${p.pricing ? `<a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a>` : pdf}</div>
+<div class="btns">${p.pricing ? "" : pdf}</div>
 </div>
 <div class="wrap page-body${p.pricing ? " one" : ""}">
 <div>
