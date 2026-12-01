@@ -347,3 +347,6 @@ form.enquiry{background:var(--white);border:1px solid var(--line);border-radius:
 .photo{margin:18px 0 22px;max-width:380px}
 .photo img{width:100%;height:auto;border-radius:14px;display:block}
 .photo figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
+
+.byline{margin:6px 0 18px;font-size:14px;color:var(--muted,#5a6b78)}
+.byline a{color:inherit;text-decoration:underline;text-underline-offset:3px}

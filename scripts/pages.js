@@ -371,6 +371,35 @@ function jsonld(p) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
 }
 
+
+// Sourced public facts shown on a page as "What the research says". Every link was opened and checked on 1 Dec 2026.
+const HBR = "https://hbr.org/2011/03/the-short-life-of-online-sales-leads";
+const RESEARCH = {
+  "website-development": [
+    "Google's own analysis of mobile sites found that [53% of visits are likely to be abandoned if a page takes longer than 3 seconds to load](https://blog.google/products/admanager/the-need-for-mobile-speed/). The study is from 2016, so read it as a direction, not today's exact figure.",
+    "Google indexes and ranks pages by what its smartphone crawler sees, so a [mobile-first build](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) is the starting point for search, not an extra.",
+  ],
+  "digital-marketing": [
+    `A Harvard Business Review study of 1.25 million online sales leads at US companies found that firms that tried to contact a lead within an hour were [nearly seven times as likely to qualify it](${HBR}) as firms that tried even an hour later. Among companies that replied at all, the average response took 42 hours.`,
+    "That is why we track each lead from ad click to first reply to booked call, and report on booked calls, not only clicks and form fills.",
+  ],
+  "ai-automation": [
+    `The Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it [nearly seven times as likely to qualify](${HBR}) than waiting even an hour longer. The average reply took 42 hours. Instant, automated first replies close that gap.`,
+  ],
+  "seo-geo-aeo": [
+    "Google says there are [no additional requirements to appear in AI Overviews or AI Mode](https://developers.google.com/search/docs/appearance/ai-features) beyond being indexed and eligible to show a snippet. Good SEO is the base for GEO and AEO.",
+    "In a 2023 academic test of generative engines, [adding statistics, quotations and cited sources raised visibility by up to about 40%](https://arxiv.org/abs/2311.09735). The authors also found results differ by domain.",
+  ],
+  "education-digital-marketing": [
+    `Speed matters for admission enquiries too. A Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it [nearly seven times as likely to qualify](${HBR}) than waiting even an hour longer.`,
+  ],
+  "real-estate-lead-generation": [
+    `Speed matters for property enquiries too. A Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it [nearly seven times as likely to qualify](${HBR}) than waiting even an hour longer.`,
+  ],
+};
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const longDate = (iso) => { const [y, m, d] = iso.split("-").map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
+
 const plainLinks = (s) => String(s).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1");
 const linkLocal = (s) => esc(s).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
 const blockId = (h) => (h.match(/^(SEO|GEO|AEO):/) || [])[1];
@@ -385,6 +414,9 @@ function render(p) {
     const list = items.length ? `<ul>${items.map((i) => `<li>${md(i)}</li>`).join("")}</ul>` : "";
     return `<section class="block"${id ? ` id="${id.toLowerCase()}"` : ""}><h2>${esc(h)}</h2>${ans}${figure}${list}</section>`;
   }).join("\n");
+  const research = RESEARCH[p.slug] ? `<section class="block" id="research"><h2>What the research says</h2><ul>${RESEARCH[p.slug].map((i) => `<li>${md(i)}</li>`).join("")}</ul></section>` : "";
+  const upd = p.updated || UPDATED;
+  const byline = p.brochure ? "" : `<p class="byline">By <a href="/about">Abhay Tai</a> · Updated <time datetime="${upd}">${longDate(upd)}</time></p>`;
   const facts = p.facts ? `<section class="block facts" id="facts"><h2>Facts at a glance</h2><dl class="facts-list">${FACTS.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl></section>` : "";
   const cards = p.cards ? `<section class="block"><h2>${p.brochure ? "Featured projects" : "Projects"}</h2><div class="work">${p.cards.map((c) => `<div class="job"><h3>${esc(c[0])}</h3><span class="sector">${esc(c[1])}</span><div class="scope">${c[2].map((x) => `<span class="chip">${esc(x)}</span>`).join("")}</div></div>`).join("")}</div></section>` : "";
   const gid = (h) => h.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -426,11 +458,13 @@ ${HEADER}
 <p class="crumbs"><a href="/">Home</a> / ${esc(p.name)}</p>
 <h1>${esc(p.h1)}</h1>
 <p class="lead">${esc(p.lede)}</p>
+${byline}
 <div class="btns">${pdf}</div>
 </div>
 <div class="wrap page-body">
 <div>
 ${p.facts === "top" ? facts + "\n" : ""}${sections}
+${research}
 ${p.facts === "bottom" ? facts + "\n" : ""}${cards}
 ${faq}
 ${brochureContact}
@@ -477,6 +511,7 @@ v.rewrites = [...PAGES.flatMap((p) => [{ source: `/${p.slug}`, destination: `/${
 fs.writeFileSync(vp, JSON.stringify(v, null, 2) + "\n");
 
 // llms-full.txt: the full text of the core pages for AI assistants (llms.txt only links to them).
+const plainWeb = (s) => String(s).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/[^)\s]*)\)/g, "$1 ($2)");
 const flat = (s) => plainLinks(Array.isArray(s) ? s.join("; ") : s);
 const full = [
   "# Taipreneur Agency: full text of core pages",
@@ -494,6 +529,7 @@ for (const p of PAGES) {
     if (s[2]) full.push(flat(s[2]));
     for (const it of s[1] || []) full.push(`- ${flat(it)}`);
   }
+  if (RESEARCH[p.slug]) { full.push("", "### What the research says"); for (const r of RESEARCH[p.slug]) full.push(`- ${plainWeb(r)}`); }
   for (const c of p.cards || []) full.push(`- ${c[0]} (${c[1]}): ${c[2].join(", ")}`);
   if (p.faq && p.faq.length) { full.push("", "### Questions and answers"); for (const [q, a] of p.faq) full.push("", `Q: ${q}`, `A: ${flat(a)}`); }
   full.push("");

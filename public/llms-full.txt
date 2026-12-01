@@ -44,6 +44,10 @@ Send us your website address and we will make it faster, free, with no obligatio
 - Build, test on real devices, launch
 - Measure enquiries and improve
 
+### What the research says
+- Google's own analysis of mobile sites found that 53% of visits are likely to be abandoned if a page takes longer than 3 seconds to load (https://blog.google/products/admanager/the-need-for-mobile-speed/). The study is from 2016, so read it as a direction, not today's exact figure.
+- Google indexes and ranks pages by what its smartphone crawler sees, so a mobile-first build (https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) is the starting point for search, not an extra.
+
 ### Questions and answers
 
 Q: How much does a website cost?
@@ -94,6 +98,10 @@ Tell us what you run today and we will show you where leads are lost, free.
 - Colleges and institutions running admission campaigns
 - Real estate developers and agents generating site-visit enquiries
 - Local and growing businesses that sell services
+
+### What the research says
+- A Harvard Business Review study of 1.25 million online sales leads at US companies found that firms that tried to contact a lead within an hour were nearly seven times as likely to qualify it (https://hbr.org/2011/03/the-short-life-of-online-sales-leads) as firms that tried even an hour later. Among companies that replied at all, the average response took 42 hours.
+- That is why we track each lead from ad click to first reply to booked call, and report on booked calls, not only clicks and form fills.
 
 ### Questions and answers
 
@@ -146,6 +154,9 @@ Tell us how your business runs and we will show you what can be automated, free.
 - Automate the repeatable steps first
 - Keep a human in the loop for anything that matters
 - Measure response time and conversion
+
+### What the research says
+- The Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it nearly seven times as likely to qualify (https://hbr.org/2011/03/the-short-life-of-online-sales-leads) than waiting even an hour longer. The average reply took 42 hours. Instant, automated first replies close that gap.
 
 ### Questions and answers
 
@@ -246,6 +257,10 @@ Send us your website address and we will send back the list of fixes, free.
 - FAQ, Organization, Service and Article schema markup
 - Short direct answers at the top of key pages
 
+### What the research says
+- Google says there are no additional requirements to appear in AI Overviews or AI Mode (https://developers.google.com/search/docs/appearance/ai-features) beyond being indexed and eligible to show a snippet. Good SEO is the base for GEO and AEO.
+- In a 2023 academic test of generative engines, adding statistics, quotations and cited sources raised visibility by up to about 40% (https://arxiv.org/abs/2311.09735). The authors also found results differ by domain.
+
 ### Questions and answers
 
 Q: What is the difference between SEO, GEO and AEO?
@@ -313,6 +328,9 @@ It starts with a free 15-minute review, then we map, build and test with your te
 ### Which colleges has Taipreneur worked with?
 We have worked on SEO, GEO, AEO and digital marketing for RPH College, Anna Leela College and UKS College. See the Projects page for what each project involved and which parts are demos.
 
+### What the research says
+- Speed matters for admission enquiries too. A Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it nearly seven times as likely to qualify (https://hbr.org/2011/03/the-short-life-of-online-sales-leads) than waiting even an hour longer.
+
 ### Questions and answers
 
 Q: Who can help my college get more admission enquiries?
@@ -370,6 +388,9 @@ We run the campaigns, build lead capture and follow-up automation, set up local 
 
 ### Where can I see Taipreneur's real estate work?
 On the Projects page: we have worked on digital marketing and lead automation for Octopus Estates.
+
+### What the research says
+- Speed matters for property enquiries too. A Harvard Business Review study of 1.25 million online sales leads at US companies found that contacting a lead within an hour made it nearly seven times as likely to qualify (https://hbr.org/2011/03/the-short-life-of-online-sales-leads) than waiting even an hour longer.
 
 ### Questions and answers
 
