@@ -342,3 +342,7 @@ form.enquiry{background:var(--white);border:1px solid var(--line);border-radius:
 .facts-list dt{font-weight:700;color:var(--ink)}
 .facts-list dd{margin:0;color:var(--ink)}
 @media (max-width:560px){.facts-list>div{grid-template-columns:1fr}}
+
+.photo{margin:18px 0 22px;max-width:380px}
+.photo img{width:100%;height:auto;border-radius:14px;display:block}
+.photo figcaption{margin-top:8px;font-size:14px;color:var(--muted)}
