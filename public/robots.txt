@@ -1,33 +1,59 @@
 # taipreneur.com robots.txt
+# Policy (Abhay, 2026-12-01): every AI crawler, assistant, search and training bot
+# is allowed to read, quote, cite and learn from all public content on this site.
 
-# AI search and answer engines: allowed
-# ChatGPT (OAI-SearchBot, ChatGPT-User), Claude, Perplexity,
-# Gemini (Google-Extended), Google AI Overviews/AI Mode (Googlebot),
-# Microsoft Copilot (uses Bing's index: Bingbot), Apple, DuckDuckGo
+# AI assistants, answer engines and AI search (live answers and citations)
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: Claude-SearchBot
 User-agent: Claude-User
+User-agent: Claude-Web
 User-agent: PerplexityBot
 User-agent: Perplexity-User
-User-agent: Google-Extended
+User-agent: Gemini-Deep-Research
+User-agent: Google-NotebookLM
+User-agent: Google-CloudVertexBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: YouBot
+User-agent: Meta-ExternalFetcher
 User-agent: Googlebot
 User-agent: Bingbot
 User-agent: Applebot
-User-agent: DuckAssistBot
 Allow: /
 Disallow: /demo/
 
-# AI training crawlers: allowed (decided by Abhay, 2026-11-11)
+# AI training and data crawlers
 User-agent: GPTBot
 User-agent: ClaudeBot
-User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: GoogleOther
 User-agent: Applebot-Extended
-User-agent: meta-externalagent
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: Amazonbot
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: ImagesiftBot
+User-agent: Omgilibot
+User-agent: PetalBot
+User-agent: Timpibot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: Webzio-Extended
+User-agent: ICC-Crawler
+User-agent: Kangaroo Bot
+User-agent: PanguBot
+User-agent: GrokBot
+User-agent: xAI-Bot
 Allow: /
 Disallow: /demo/
 
-# SEO scrapers: blocked
+# SEO tool scrapers (not AI): blocked
 User-agent: AhrefsBot
 User-agent: MJ12bot
 User-agent: DotBot
