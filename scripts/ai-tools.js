@@ -237,7 +237,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="wrap">
   <div class="sitebar">
     <a class="brand" href="/"><span class="t">TAI</span><span class="p">PRENEUR</span></a>
-    <nav aria-label="Site" style="flex-wrap:wrap;justify-content:flex-end;row-gap:6px"><a href="/">Home</a><a href="/#services">Services</a><a href="/#sectors">Sectors</a><a href="/projects">Work</a><a href="/about">About</a><a href="/faq">FAQ</a><a href="/blog">Blog</a><a href="/#contact">Contact</a></nav>
+    <nav aria-label="Site" style="flex-wrap:wrap;justify-content:flex-end;row-gap:6px"><a href="/">Home</a><a href="/#services">Services</a><a href="/pricing">Pricing</a><a href="/#sectors">Sectors</a><a href="/projects">Work</a><a href="/about">About</a><a href="/faq">FAQ</a><a href="/blog">Blog</a><a href="/#contact">Contact</a></nav>
   </div>
 
   <div class="crumbs"><a href="/blog">Blog</a> / AI tools</div>

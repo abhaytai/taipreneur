@@ -11,6 +11,7 @@
 - [AI Automation](https://taipreneur.com/ai-automation): lead capture, follow-up, CRM and reporting automation
 - [SEO, GEO and AEO](https://taipreneur.com/seo-geo-aeo): search, AI-assistant and answer-engine visibility
 - [Build MVP in 30 Days](https://taipreneur.com/build-mvp-in-30-days): build your startup MVP from 0 to 1 in 30 days, working closely with the founder
+- [Pricing](https://taipreneur.com/pricing): starting prices in INR (USD approximate) for every service, a free offer with each, quote after a free 15-minute call
 
 ## Sectors
 - [Digital marketing for colleges](https://taipreneur.com/education-digital-marketing)

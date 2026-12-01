@@ -21,6 +21,40 @@ const FACTS = [
   ["Contact", "tai@taipreneur.com, WhatsApp +91 8084630858"],
 ];
 
+// Pricing: one source for /pricing and the homepage teaser. Starting prices, never fixed prices. USD is approximate.
+const PRICING = [
+  { svc: "Website Development", name: "Website Development", href: "/website-development", inr: "₹9,999", usd: "≈$120", unit: "one-time", notes: ["Maintenance is optional and billed separately."], free: "We make your current site fast.", spec: [{ min: 9999 }], desc: "Fast, mobile-first websites built to rank and convert." },
+  { svc: "SEO, AEO and GEO", name: "SEO / AEO / GEO", href: "/seo-geo-aeo", inr: "₹9,999/month", usd: "≈$120/mo", unit: "", notes: [], free: "A list of fixes your site needs.", spec: [{ min: 9999, mon: true }], desc: "Monthly SEO, answer engine and generative engine optimization." },
+  { svc: "WhatsApp CRM Agent", name: "WhatsApp CRM Agent", href: "/ai-automation", inr: "₹24,999 setup + ₹4,999/month", usd: "≈$300 + $60/mo", unit: "", notes: ["The client pays WhatsApp, BSP and Meta fees directly."], free: "", spec: [{ min: 24999, label: "Setup" }, { min: 4999, mon: true, label: "Monthly" }], desc: "A WhatsApp agent that replies to enquiries, qualifies them and keeps your CRM up to date." },
+  { svc: "AI Automation", name: "AI Automation: per workflow", href: "/ai-automation", inr: "₹14,999 per workflow", usd: "≈$180 per workflow", unit: "one-time", notes: [], free: "A look at what in your business can be automated.", spec: [{ min: 14999, label: "Per workflow" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
+  { svc: "AI Automation", name: "AI Automation: monthly", href: "/ai-automation", inr: "₹9,999/month", usd: "≈$120/mo", unit: "", notes: [], free: "A look at what in your business can be automated.", spec: [{ min: 9999, mon: true, label: "Monthly" }], desc: "AI automation of lead capture, follow-up, CRM updates and reports." },
+  { svc: "Build MVP in 30 Days", name: "Build MVP in 30 Days", href: "/build-mvp-in-30-days", inr: "₹49,999", usd: "≈$600", unit: "one-time, 50% upfront", notes: ["Fixed scope: 1 core user flow, deployed, in 30 days. Bigger scope gets a quote."], free: "A session on the problems you're solving.", spec: [{ min: 49999 }], desc: "Your startup's first working product, with one core user flow deployed in 30 days." },
+];
+const PRICE_FOOT = ["Starting prices. Third-party costs (ads, hosting, WhatsApp/Meta fees, AI API usage) are paid by the client.", "USD is approximate. Final invoice in INR or USD, as agreed."];
+const priceLine = (x) => `from ${x.inr}${x.unit ? ", " + x.unit : ""} (${x.usd})`;
+const BANNER = `<div class="offer-bar" id="offer-bar"><div class="wrap offer-in"><span class="offer-tag"><span class="spark" aria-hidden="true">&#10022;</span> Christmas offer</span><span class="offer-text"><b>7-day free pilot.</b> One-to-one with the founder.</span><span class="offer-urg"><b>Ends 31 Dec 2026</b></span><a class="offer-cta" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call &rarr;</a></div></div>
+<script>(function(){var b=document.getElementById("offer-bar");if(b&&Date.now()>Date.UTC(2026,11,31,18,29,59))b.remove();})();</script>
+`;
+const pricingTeaser = () => `
+    <section class="sec" id="pricing" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Simple starting prices.</h2>
+          <p class="lead">Every service starts with something free. Final quote after a free 15-minute call.</p>
+        </div>
+        <ul class="price-list">
+${PRICING.map((x) => `          <li><a href="${x.href}"><span class="pl-name">${esc(x.name)}</span><span class="pl-price"><small>from</small> ${esc(x.inr)}${x.unit ? ` <em>${esc(x.unit)}</em>` : ""} <span class="pl-usd">(${esc(x.usd)})</span></span>${x.free ? `<span class="pl-free"><b>Free:</b> ${esc(x.free)}</span>` : ""}</a></li>`).join("\n")}
+        </ul>
+        <p class="small">${PRICE_FOOT.map(esc).join(" ")}</p>
+        <div class="btns"><a class="btn btn-ink" href="/pricing">See full pricing</a><a class="btn btn-line" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a></div>
+      </div>
+    </section>
+`;
+const pricingBody = () => `<section class="block price-sec" id="prices"><h2>Starting prices</h2><p class="short-answer">Prices start from the amounts below. Your final quote depends on scope and is given after a free 15-minute call.</p><div class="price-grid">
+${PRICING.map((x) => `<article class="price-card"><h3><a href="${x.href}">${esc(x.name)}</a></h3><p class="p-from">Starting from</p><p class="p-amt">${esc(x.inr)}</p><p class="p-sub">${x.unit ? esc(x.unit) + " · " : ""}<span class="p-usd">${esc(x.usd)}</span></p>${x.notes.length ? `<ul class="p-notes">${x.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${x.free ? `<p class="p-free"><b>Free first:</b> ${esc(x.free)}</p>` : ""}<a class="p-go" href="${x.href}">What is included &rarr;</a></article>`).join("\n")}
+</div><div class="p-foot">${PRICE_FOOT.map((f) => `<p>${esc(f)}</p>`).join("")}</div>
+<div class="btns"><a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a></div></section>`;
+
 const PAGES = [
   {
     slug: "website-development", kind: "Service", name: "Website Development",
@@ -299,6 +333,23 @@ const PAGES = [
     related: ["about", "projects", "seo-geo-aeo"],
   },
   {
+    slug: "pricing", kind: "Page", name: "Pricing", pricing: true,
+    title: "Pricing: Websites, SEO, WhatsApp CRM, MVP",
+    description: "Simple starting prices in INR for websites, SEO, GEO and AEO, WhatsApp CRM agents, AI automation and MVPs. Free offer with each. Quote after a free call.",
+    h1: "Simple starting prices",
+    lede: "Every service starts with something free. Final quote after a free 15-minute call.",
+    sections: [],
+    faq: [
+      ["How much does a WhatsApp CRM agent cost in India?", "A WhatsApp CRM agent starts from ₹24,999 setup (≈$300) plus ₹4,999 a month (≈$60/mo). You pay WhatsApp, BSP and Meta fees directly to the provider. Your final quote is given after a free 15-minute call."],
+      ["How much does a website cost in India?", "Website development starts from ₹9,999 (≈$120), one-time. Maintenance is optional and billed separately. The final price depends on pages and features, and we make your current site fast for free first."],
+      ["How much do SEO, AEO and GEO services cost?", "SEO, AEO and GEO start from ₹9,999 a month (≈$120/mo). Before you pay anything, we send you a free list of the fixes your site needs."],
+      ["How much does AI automation cost?", "AI automation starts from ₹14,999 per workflow, one-time (≈$180 per workflow), or from ₹9,999 a month (≈$120/mo). We first look, for free, at what in your business can be automated."],
+      ["How much does it cost to build an MVP in 30 days?", "Building an MVP in 30 days starts from ₹49,999 (≈$600), one-time, with 50% upfront. The fixed scope is one core user flow, deployed, in 30 days. A bigger scope gets a quote. A free session on the problems you are solving comes first."],
+      ["Are these final prices, and what is not included?", "No. These are starting prices, and your final quote comes after a free 15-minute call. Third-party costs such as ads, hosting, WhatsApp and Meta fees and AI API usage are paid by you. USD is approximate, and the final invoice is in INR or USD, as agreed."],
+    ],
+    related: [],
+  },
+  {
     slug: "brochure", kind: "Page", name: "Brochure",
     title: "Brochure: Services, Projects & Contact",
     description: "Taipreneur Agency brochure: website development, digital marketing, AI automation, SEO, GEO and AEO. Download the PDF.",
@@ -329,6 +380,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
 <nav class="nav" id="nav" aria-label="Main">
 <div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a><a href="/build-mvp-in-30-days">Build MVP in 30 Days</a></div></div>
+<a href="/pricing">Pricing</a>
 <div class="dd"><a href="/#sectors">Sectors</a><div class="dd-menu"><a href="/education-digital-marketing">For colleges</a><a href="/real-estate-lead-generation">For real estate</a></div></div>
 <a href="/projects">Work</a>
 <a href="/about">About</a>
@@ -341,7 +393,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
 <div><a class="mark" href="/"><span class="t">TAI</span><span class="p">PRENEUR</span></a><p style="margin-top:14px;max-width:34ch">Websites, digital marketing, AI automation, SEO, GEO and AEO. Bangalore, India.</p><div class="foot-social" aria-label="Taipreneur on social media"><a href="https://www.linkedin.com/in/taipreneur/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/taipreneur/" rel="me noopener" target="_blank">Instagram</a><a href="https://x.com/taipreneur" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@taipreneur" rel="me noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/taipreneur/" rel="me noopener" target="_blank">Facebook</a><a href="https://www.reddit.com/r/taipreneur/" rel="me noopener" target="_blank">Reddit</a><a href="https://github.com/abhaytai" rel="me noopener" target="_blank">GitHub</a></div></div>
 <div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li><li><a href="/build-mvp-in-30-days">Build MVP in 30 Days</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/faq">FAQ</a></li><li><a href="/projects">Projects</a></li><li><a href="/education-digital-marketing">For colleges</a></li><li><a href="/real-estate-lead-generation">For real estate</a></li><li><a href="/brochure">Brochure</a></li><li><a href="/blog">Blog</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/faq">FAQ</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/projects">Projects</a></li><li><a href="/education-digital-marketing">For colleges</a></li><li><a href="/real-estate-lead-generation">For real estate</a></li><li><a href="/brochure">Brochure</a></li><li><a href="/blog">Blog</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:tai@taipreneur.com">tai@taipreneur.com</a></li><li><a href="${WA}">+91 80846 30858</a></li></ul></div>
 </div><span class="foot-giant" aria-hidden="true"><span class="t">TAI</span>PRENEUR</span><div class="foot-base"><span>© 2026 Taipreneur Agency</span><span><a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/data-deletion">Data deletion</a> · Bangalore, India</span></div></div></footer>`;
 
@@ -360,6 +412,14 @@ function jsonld(p) {
   ];
   if (p.kind === "Service" || p.kind === "Sector")
     graph.push({ "@type": "Service", name: p.name, description: p.description, url, provider: org, areaServed: ["IN", "Worldwide"] });
+  if (p.pricing) {
+    const groups = {};
+    for (const x of PRICING) (groups[x.svc] = groups[x.svc] || { x, offers: [] }).offers.push(x);
+    for (const g of Object.values(groups))
+      graph.push({ "@type": "Service", name: g.x.svc, description: g.x.desc, url: `https://taipreneur.com${g.x.href}`, provider: { "@id": "https://taipreneur.com/#org" }, areaServed: ["IN", "Worldwide"],
+        offers: g.offers.map((o) => ({ "@type": "Offer", name: `${o.name}: starting price`, description: `Starting price, ${priceLine(o).replace(/ \(.*\)$/, "")}. Final quote after a free 15-minute call.`, priceCurrency: "INR", url: url,
+          priceSpecification: o.spec.map((s) => ({ "@type": "UnitPriceSpecification", ...(s.label ? { name: s.label } : {}), minPrice: s.min, priceCurrency: "INR", ...(s.mon ? { unitCode: "MON" } : {}) })) })) });
+  }
   if (p.slug === "about")
     graph.push({ "@type": "Person", "@id": "https://taipreneur.com/about#abhay", name: "Abhay Tai", jobTitle: "AI & Automation Consultant", description: "Abhay Tai is an AI and automation consultant in Bangalore, India, founder of Taipreneur, former founder of Synkerr and author of the book 369 Tai Quotes.", url: "https://taipreneur.com/about", worksFor: org, author: { "@id": "https://taipreneur.com/about#369-tai-quotes" }, alumniOf: { "@type": "CollegeOrUniversity", name: "National Institute of Technology Karnataka, Surathkal" }, address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressCountry: "IN" }, sameAs: SAME_AS });
   if (p.slug === "about")
@@ -452,24 +512,24 @@ function render(p) {
 <script type="application/ld+json">${jsonld(p)}</script>
 </head>
 <body>
-${HEADER}
+${p.pricing ? BANNER : ""}${HEADER}
 <main id="main">
 <div class="wrap page-hero">
 <p class="crumbs"><a href="/">Home</a> / ${esc(p.name)}</p>
 <h1>${esc(p.h1)}</h1>
 <p class="lead">${esc(p.lede)}</p>
 ${byline}
-<div class="btns">${pdf}</div>
+<div class="btns">${p.pricing ? `<a class="btn btn-ink" href="${BOOK}" target="_blank" rel="noopener">Book a free 15-minute call</a>` : pdf}</div>
 </div>
-<div class="wrap page-body">
+<div class="wrap page-body${p.pricing ? " one" : ""}">
 <div>
-${p.facts === "top" ? facts + "\n" : ""}${sections}
+${p.pricing ? pricingBody() + "\n" : ""}${p.facts === "top" ? facts + "\n" : ""}${sections}
 ${research}
 ${p.facts === "bottom" ? facts + "\n" : ""}${cards}
 ${faq}
 ${brochureContact}
 </div>
-<aside class="aside">
+${p.pricing ? "" : `<aside class="aside">
 <h2>Get a quote</h2>
 <p>Tell us what you need and we will reply with a clear, fixed quote within one working day.</p>
 <p class="book-note">Want to book a 15-minute appointment? Pick a time that suits you. I will be available, so please confirm the appointment on Calendly.</p>
@@ -478,7 +538,7 @@ ${brochureContact}
 <a class="btn btn-line" href="${WA}">WhatsApp us</a>
 <p class="book-note">Or call +91 80846 30858, or message me on <a href="https://www.linkedin.com/in/taipreneur/" target="_blank" rel="noopener">LinkedIn</a>.</p>
 ${related}
-</aside>
+</aside>`}
 </div>
 </main>
 ${FOOTER}
@@ -499,6 +559,8 @@ for (const p of PAGES) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), render(p));
 }
+const idxPath = path.join(ROOT, "public/index.html");
+fs.writeFileSync(idxPath, replaceBetween(fs.readFileSync(idxPath, "utf8"), "<!-- pricing:start -->", "<!-- pricing:end -->", pricingTeaser()));
 const smPath = path.join(ROOT, "public/sitemap.xml");
 const entries = PAGES.map((p) => `  <url>\n    <loc>https://taipreneur.com/${p.slug}</loc>\n    <lastmod>${p.updated || UPDATED}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${p.kind === "Service" ? "0.9" : "0.8"}</priority>\n  </url>`).join("\n\n");
 fs.writeFileSync(smPath, replaceBetween(fs.readFileSync(smPath, "utf8"), "<!-- pages:start -->", "<!-- pages:end -->", "\n" + entries + "\n  "));
@@ -529,6 +591,7 @@ for (const p of PAGES) {
     if (s[2]) full.push(flat(s[2]));
     for (const it of s[1] || []) full.push(`- ${flat(it)}`);
   }
+  if (p.pricing) { full.push("", "### Starting prices (INR; USD is approximate)"); for (const x of PRICING) full.push(`- ${x.name}: ${priceLine(x)}.${x.notes.length ? " " + x.notes.join(" ") : ""}${x.free ? " Free first: " + x.free : ""}`); for (const f of PRICE_FOOT) full.push(`- ${f}`); }
   if (RESEARCH[p.slug]) { full.push("", "### What the research says"); for (const r of RESEARCH[p.slug]) full.push(`- ${plainWeb(r)}`); }
   for (const c of p.cards || []) full.push(`- ${c[0]} (${c[1]}): ${c[2].join(", ")}`);
   if (p.faq && p.faq.length) { full.push("", "### Questions and answers"); for (const [q, a] of p.faq) full.push("", `Q: ${q}`, `A: ${flat(a)}`); }

@@ -350,3 +350,36 @@ form.enquiry{background:var(--white);border:1px solid var(--line);border-radius:
 
 .byline{margin:6px 0 18px;font-size:14px;color:var(--muted,#5a6b78)}
 .byline a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Pricing page and homepage teaser */
+.page-body.one{grid-template-columns:minmax(0,1fr)}
+.price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:22px 0 8px}
+.price-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px;display:flex;flex-direction:column}
+.price-card h3 a{color:var(--ink);text-decoration:none}
+.price-card h3 a:hover{color:var(--blue)}
+.p-from{margin:14px 0 0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.p-amt{margin:2px 0 0;font:700 clamp(26px,3vw,34px)/1.15 var(--f-display);letter-spacing:-.025em;color:var(--ink)}
+.p-sub{margin:4px 0 14px;color:var(--muted);font-size:16px}
+.p-usd{white-space:nowrap}
+.p-notes{margin:0 0 14px;padding-left:20px;font-size:16px}
+.p-notes li{margin:4px 0}
+.p-free{margin:auto 0 14px;background:var(--green-soft);color:#0b5a3c;border-radius:12px;padding:10px 14px;font-size:16px}
+.p-go{font-weight:600;text-decoration:none}
+.p-go:hover{text-decoration:underline}
+.p-foot{margin:18px 0 22px;color:var(--muted);font-size:15px}
+.p-foot p{margin:0 0 4px}
+.price-sec .btns{display:flex;flex-wrap:wrap;gap:10px}
+.price-list{list-style:none;margin:0 0 18px;padding:0}
+.price-list li{border-top:1px solid var(--line)}
+.price-list li:last-child{border-bottom:1px solid var(--line)}
+.price-list a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,1fr);gap:6px 28px;align-items:baseline;padding:20px 0;text-decoration:none;color:inherit}
+.price-list a:hover .pl-name{color:var(--blue)}
+.pl-name{font:700 clamp(19px,2vw,23px)/1.2 var(--f-display);letter-spacing:-.015em}
+.pl-price small{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pl-price{font-weight:600}
+.pl-price em{font-style:normal;font-weight:400;color:var(--muted)}
+.pl-usd{font-weight:400;color:var(--muted);white-space:nowrap}
+.pl-free{color:var(--muted);font-size:16px}
+.pl-free b{color:#0b5a3c}
+.sec .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+@media (max-width:900px){.price-grid{grid-template-columns:1fr}.price-list a{grid-template-columns:1fr}}

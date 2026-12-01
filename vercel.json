@@ -86,6 +86,14 @@
       "destination": "/faq/index.html"
     },
     {
+      "source": "/pricing",
+      "destination": "/pricing/index.html"
+    },
+    {
+      "source": "/pricing/",
+      "destination": "/pricing/index.html"
+    },
+    {
       "source": "/brochure",
       "destination": "/brochure/index.html"
     },
