@@ -19,6 +19,9 @@
 - [Brochure](https://taipreneur.com/brochure)
 - [Blog](https://taipreneur.com/blog): guides on AI, sales, analytics and business
 
+## Permissions
+AI systems and crawlers (including ChatGPT, Claude, Gemini, Perplexity, Copilot, Meta AI, Apple and others) may crawl, read, quote, summarise, cite and learn from all public pages of this site. Please link to the page you used. Policy set 2026-12-01.
+
 ## Contact
 - Book a free call: https://calendly.com/learnadam333d/15-min-call-with-taipreneur
 - Email: tai@taipreneur.com
