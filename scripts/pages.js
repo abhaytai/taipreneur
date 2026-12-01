@@ -78,11 +78,11 @@ const PAGES = [
     related: ["digital-marketing", "real-estate-lead-generation", "website-development"],
   },
   {
-    slug: "30-days-startups", kind: "Service", name: "30 Days Startups",
-    title: "30 Days Startups: Build Your MVP from 0 to 1 in 30 Days",
+    slug: "build-mvp-in-30-days", kind: "Service", name: "Build MVP in 30 Days",
+    title: "Build Your MVP in 30 Days: Startup MVP Development in Bangalore",
     description: "Build your startup's first working product (MVP) in 30 days, working closely with the founder. Free session on the problems you are trying to solve. Taipreneur, Bangalore.",
     h1: "Build your MVP from 0 to 1 in 30 days",
-    lede: "30 Days Startups is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.",
+    lede: "This service is for founders who want a working first version of their product fast. We work closely with you for 30 days to turn one clear problem into something real people can use.",
     sections: [
       ["Free: a session on the problems you are trying to solve", ["We go through the pain points and problems you are trying to solve", "We help you pick the one problem worth building first", "You leave with a clear next step, whether or not you work with us"], "Book a free session and we will work through your problem with you before you spend anything."],
       ["Who it is for", ["First-time founders with an idea and no product yet", "Founders who have a problem to solve but have not decided what to build", "Small businesses that want to try a new product or service quickly"]],
@@ -300,7 +300,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 <a class="mark" href="/" aria-label="Taipreneur home"><span class="t">TAI</span><span class="p">PRENEUR</span></a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" onclick="var n=document.getElementById('nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'Close':'Menu'">Menu</button>
 <nav class="nav" id="nav" aria-label="Main">
-<div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a><a href="/30-days-startups">30 Days Startups</a></div></div>
+<div class="dd"><a href="/#services">Services</a><div class="dd-menu"><a href="/website-development">Website development</a><a href="/digital-marketing">Digital marketing</a><a href="/ai-automation">AI automation</a><a href="/seo-geo-aeo">SEO, GEO and AEO</a><a href="/build-mvp-in-30-days">Build MVP in 30 Days</a></div></div>
 <div class="dd"><a href="/#sectors">Sectors</a><div class="dd-menu"><a href="/education-digital-marketing">For colleges</a><a href="/real-estate-lead-generation">For real estate</a></div></div>
 <a href="/projects">Work</a>
 <a href="/about">About</a>
@@ -312,7 +312,7 @@ const HEADER = `<a class="skip" href="#main">Skip to content</a>
 
 const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
 <div><a class="mark" href="/"><span class="t">TAI</span><span class="p">PRENEUR</span></a><p style="margin-top:14px;max-width:34ch">Websites, digital marketing, AI automation, SEO, GEO and AEO. Bangalore, India.</p><div class="foot-social" aria-label="Taipreneur on social media"><a href="https://www.linkedin.com/in/taipreneur/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/taipreneur/" rel="me noopener" target="_blank">Instagram</a><a href="https://x.com/taipreneur" rel="me noopener" target="_blank">X</a><a href="https://www.youtube.com/@taipreneur" rel="me noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/taipreneur/" rel="me noopener" target="_blank">Facebook</a><a href="https://www.reddit.com/r/taipreneur/" rel="me noopener" target="_blank">Reddit</a><a href="https://github.com/abhaytai" rel="me noopener" target="_blank">GitHub</a></div></div>
-<div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li><li><a href="/30-days-startups">30 Days Startups</a></li></ul></div>
+<div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li><li><a href="/build-mvp-in-30-days">Build MVP in 30 Days</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/faq">FAQ</a></li><li><a href="/projects">Projects</a></li><li><a href="/education-digital-marketing">For colleges</a></li><li><a href="/real-estate-lead-generation">For real estate</a></li><li><a href="/brochure">Brochure</a></li><li><a href="/blog">Blog</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:tai@taipreneur.com">tai@taipreneur.com</a></li><li><a href="${WA}">+91 80846 30858</a></li></ul></div>
 </div><span class="foot-giant" aria-hidden="true"><span class="t">TAI</span>PRENEUR</span><div class="foot-base"><span>© 2026 Taipreneur Agency</span><span>Bangalore, India</span></div></div></footer>`;
