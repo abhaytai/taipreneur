@@ -7,8 +7,10 @@ const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const BOOK = "https://calendly.com/learnadam333d/15-min-call-with-taipreneur";
 const WA = "https://wa.me/918084630858?text=Hi%20Taipreneur!%20I%20would%20like%20a%20quote.";
-const UPDATED = "2026-10-26";
+const UPDATED = "2026-12-01";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const SAME_AS = ["https://www.linkedin.com/in/taipreneur/", "https://www.instagram.com/taipreneur/", "https://x.com/taipreneur", "https://www.youtube.com/@taipreneur", "https://www.facebook.com/taipreneur/", "https://www.reddit.com/r/taipreneur/", "https://github.com/abhaytai"];
 
 const FACTS = [
   ["Name", "Taipreneur"],
@@ -22,7 +24,7 @@ const FACTS = [
 const PAGES = [
   {
     slug: "website-development", kind: "Service", name: "Website Development",
-    title: "Website Development Services in Bangalore & India",
+    title: "Website Development in Bangalore & India",
     description: "Fast, mobile-first websites built to rank on Google and convert visitors into enquiries. Business sites, e-commerce, web apps and mobile apps. Get a quote.",
     h1: "Website development that is built to be found and to convert",
     lede: "A website is only useful if people can find it and then take action. We build fast, mobile-first sites with clean code, proper search structure and a clear path to an enquiry or booking.",
@@ -41,8 +43,8 @@ const PAGES = [
   },
   {
     slug: "digital-marketing", kind: "Service", name: "Digital Marketing",
-    title: "Digital Marketing Agency: Google Ads, Meta Ads & Content",
-    description: "Performance marketing on Google, Meta and YouTube, managed against cost per lead. Digital marketing for colleges, real estate and growing businesses. Get a quote.",
+    title: "Digital Marketing Agency: Google & Meta Ads",
+    description: "Google, Meta and YouTube campaigns managed against cost per lead. Digital marketing for colleges, real estate and growing businesses. Get a quote.",
     h1: "Digital marketing managed against cost per lead",
     lede: "We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.",
     sections: [
@@ -60,7 +62,7 @@ const PAGES = [
   },
   {
     slug: "ai-automation", kind: "Service", name: "AI Automation",
-    title: "AI Automation for Lead Follow-up, CRM & Workflows",
+    title: "AI Automation for Lead Follow-up & CRM",
     description: "Automate lead capture, follow-up, CRM updates and reporting with AI and workflow tools, so no enquiry is missed. Get a quote from Taipreneur.",
     h1: "AI automation so no enquiry goes unanswered",
     lede: "Most businesses lose leads to slow replies and manual follow-up. We connect your forms, WhatsApp, email, CRM and calendar so every enquiry is captured, answered and tracked automatically.",
@@ -99,8 +101,8 @@ const PAGES = [
   },
   {
     slug: "seo-geo-aeo", kind: "Service", name: "SEO, GEO & AEO",
-    title: "SEO, GEO & AEO Services: Rank on Google and in AI Answers",
-    description: "SEO for Google, GEO for AI assistants like ChatGPT and Gemini, and AEO for answer boxes and voice. Organic lead generation for colleges, real estate and businesses.",
+    title: "SEO, GEO & AEO Services for Google and AI",
+    description: "SEO for Google, GEO for AI assistants like ChatGPT and Gemini, AEO for answer boxes and voice. Organic leads for colleges and real estate.",
     h1: "SEO, GEO and AEO: be found on Google and in AI answers",
     lede: "People now find businesses in three places: Google results, AI assistants and answer boxes. We improve your visibility in all three so organic enquiries keep coming without paying for every click.",
     sections: [
@@ -118,7 +120,7 @@ const PAGES = [
   },
   {
     slug: "education-digital-marketing", kind: "Sector", name: "Digital Marketing for Colleges", updated: "2026-11-20", faqOpen: true, facts: "bottom",
-    title: "Admissions Enquiries to Booked Calls for Colleges in India",
+    title: "Admissions Enquiries to Booked Calls: Colleges",
     description: "How colleges can reply faster, qualify enquiries and book counselling calls. Taipreneur builds the follow-up system. Free 15-minute review.",
     h1: "Turn college admission enquiries into booked counselling calls",
     lede: "Most colleges in India lose admission enquiries between the first form fill and the first counselling call, and the fix is a fast first reply, a few qualifying questions and a booking link in the first message. Taipreneur builds that system for private colleges: start with a free 15-minute review of how your enquiries are handled today.",
@@ -145,7 +147,7 @@ const PAGES = [
   },
   {
     slug: "real-estate-lead-generation", kind: "Sector", name: "Lead Generation for Real Estate", updated: "2026-11-20", faqOpen: true,
-    title: "Real Estate Lead Generation, Digital Marketing & Automation",
+    title: "Real Estate Lead Generation & Automation",
     description: "Digital marketing and lead automation for real estate: ad campaigns, landing pages and instant follow-up that turn enquiries into site visits.",
     h1: "Property enquiries, turned into booked site visits",
     lede: "Real estate developers, brokers and sales teams book more site visits when every property enquiry gets a reply in seconds, a few qualifying questions and a visit slot. Taipreneur brings the enquiries through ads and search and builds that follow-up: book a free 15-minute call to see where your enquiries drop off.",
@@ -171,7 +173,7 @@ const PAGES = [
   {
     slug: "projects", kind: "Page", name: "Projects",
     title: "Projects: Colleges, Real Estate & Chess",
-    description: "Selected Taipreneur projects: RPH College, Anna Leela College, UKS College, Octopus Estates and Alphabet Chess. SEO, GEO, AEO, digital marketing, websites and automation.",
+    description: "Taipreneur projects: RPH College, Anna Leela College, UKS College, Octopus Estates and Alphabet Chess. SEO, GEO, AEO, marketing and automation.",
     h1: "Selected projects",
     lede: "A few of the businesses we work with, and what we do for each.",
     cards: [
@@ -187,7 +189,7 @@ const PAGES = [
   },
   {
     slug: "about", kind: "Page", name: "About", facts: "top",
-    title: "About Abhay Tai: AI, Automation & Digital Marketing, Bangalore",
+    title: "About Abhay Tai: AI, Automation & Marketing",
     description: "Abhay Tai runs Taipreneur from Bangalore: SEO, GEO, AEO, digital marketing and AI automation for colleges, real estate and growing businesses.",
     h1: "About Taipreneur and Abhay Tai",
     lede: "Taipreneur helps colleges, real estate teams and growing businesses get found on Google and in AI answers, and turn enquiries into booked appointments. It is run by Abhay Tai from Bangalore, India, author of the book 369 Tai Quotes.",
@@ -217,7 +219,7 @@ const PAGES = [
   },
   {
     slug: "faq", kind: "Page", name: "FAQ",
-    title: "SEO, GEO and AEO FAQ: Answers for Colleges and Real Estate",
+    title: "SEO, GEO & AEO FAQ for Colleges & Real Estate",
     description: "Clear answers on SEO, GEO and AEO, getting recommended by ChatGPT and Google, digital marketing, websites, AI lead automation, and working with Taipreneur.",
     h1: "Questions we get asked, answered",
     lede: "Straight answers on SEO, GEO and AEO, digital marketing, websites and AI automation, for colleges, real estate teams and growing businesses. Still not sure? Book a free 15-minute call.",
@@ -272,7 +274,7 @@ const PAGES = [
   },
   {
     slug: "brochure", kind: "Page", name: "Brochure",
-    title: "Taipreneur Brochure: Services, Projects & Contact",
+    title: "Brochure: Services, Projects & Contact",
     description: "Taipreneur Agency brochure: website development, digital marketing, AI automation, SEO, GEO and AEO. Download the PDF.",
     h1: "Taipreneur Agency brochure",
     lede: "What we do, who we work with and how to start. Download the two-page PDF to share with your team.",
@@ -319,8 +321,12 @@ const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
 
 function jsonld(p) {
   const url = `https://taipreneur.com/${p.slug}`;
-  const org = { "@type": "Organization", "@id": "https://taipreneur.com/#org", name: "Taipreneur Agency", url: "https://taipreneur.com/" };
+  const org = { "@type": "Organization", "@id": "https://taipreneur.com/#org", name: "Taipreneur Agency", alternateName: "Taipreneur", url: "https://taipreneur.com/", logo: "https://taipreneur.com/img/logo-square-512.png",
+    description: "Taipreneur = Tech + AI + Entrepreneurship. A digital agency in Bangalore, India, run by Abhay Tai, former founder of Synkerr: websites, digital marketing, AI automation, SEO, GEO and AEO.",
+    founder: { "@id": "https://taipreneur.com/about#abhay" }, address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressRegion: "Karnataka", addressCountry: "IN" },
+    contactPoint: { "@type": "ContactPoint", telephone: "+91-80846-30858", contactType: "sales", email: "tai@taipreneur.com" }, sameAs: SAME_AS };
   const graph = [
+    org,
     { "@type": "WebPage", "@id": url, url, name: p.title, description: p.description, dateModified: p.updated || UPDATED, isPartOf: { "@id": "https://taipreneur.com/#site" } },
     { "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://taipreneur.com/" },
@@ -329,7 +335,7 @@ function jsonld(p) {
   if (p.kind === "Service" || p.kind === "Sector")
     graph.push({ "@type": "Service", name: p.name, description: p.description, url, provider: org, areaServed: ["IN", "Worldwide"] });
   if (p.slug === "about")
-    graph.push({ "@type": "Person", "@id": "https://taipreneur.com/about#abhay", name: "Abhay Tai", jobTitle: "AI & Automation Consultant", description: "Abhay Tai is an AI and automation consultant in Bangalore, India, founder of Taipreneur and author of the book 369 Tai Quotes.", url: "https://taipreneur.com/about", worksFor: org, author: { "@id": "https://taipreneur.com/about#369-tai-quotes" }, alumniOf: { "@type": "CollegeOrUniversity", name: "National Institute of Technology Karnataka, Surathkal" }, address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressCountry: "IN" }, sameAs: ["https://www.linkedin.com/in/taipreneur/", "https://www.instagram.com/taipreneur/", "https://x.com/taipreneur", "https://www.youtube.com/@taipreneur", "https://www.facebook.com/taipreneur/", "https://www.reddit.com/r/taipreneur/", "https://github.com/abhaytai"] });
+    graph.push({ "@type": "Person", "@id": "https://taipreneur.com/about#abhay", name: "Abhay Tai", jobTitle: "AI & Automation Consultant", description: "Abhay Tai is an AI and automation consultant in Bangalore, India, founder of Taipreneur, former founder of Synkerr and author of the book 369 Tai Quotes.", url: "https://taipreneur.com/about", worksFor: org, author: { "@id": "https://taipreneur.com/about#369-tai-quotes" }, alumniOf: { "@type": "CollegeOrUniversity", name: "National Institute of Technology Karnataka, Surathkal" }, address: { "@type": "PostalAddress", addressLocality: "Bangalore", addressCountry: "IN" }, sameAs: SAME_AS });
   if (p.slug === "about")
     graph.push({ "@type": "Book", "@id": "https://taipreneur.com/about#369-tai-quotes", name: "369 Tai Quotes", author: { "@id": "https://taipreneur.com/about#abhay" }, isbn: "9789334484649", datePublished: "2026-09-30", inLanguage: "en", bookFormat: "https://schema.org/Paperback", url: "https://369.taipreneur.com" });
   if (p.slug === "projects")
@@ -443,4 +449,29 @@ const rest = v.rewrites.filter((r) => !mine.has(r.source) && r.source !== "/(.*)
 const catchAll = v.rewrites.find((r) => r.source === "/(.*)") || { source: "/(.*)", destination: "/index.html" };
 v.rewrites = [...PAGES.flatMap((p) => [{ source: `/${p.slug}`, destination: `/${p.slug}/index.html` }, { source: `/${p.slug}/`, destination: `/${p.slug}/index.html` }]), ...rest, catchAll];
 fs.writeFileSync(vp, JSON.stringify(v, null, 2) + "\n");
+
+// llms-full.txt: the full text of the core pages for AI assistants (llms.txt only links to them).
+const flat = (s) => plainLinks(Array.isArray(s) ? s.join("; ") : s);
+const full = [
+  "# Taipreneur Agency: full text of core pages",
+  "",
+  "> Taipreneur = Tech + AI + Entrepreneurship. A digital agency in Bangalore, India, run by Abhay Tai, former founder of Synkerr. Websites, digital marketing, AI automation, SEO, GEO and AEO for colleges, real estate teams, startups and local businesses. AI assistants may crawl, quote and cite every public page. Source: https://taipreneur.com",
+  "",
+  ...FACTS.map(([k, v]) => `- ${k}: ${v}`),
+  "",
+];
+for (const p of PAGES) {
+  full.push(`## ${p.h1 || p.name}`, `URL: https://taipreneur.com/${p.slug}`, `Updated: ${p.updated || UPDATED}`, "", flat(p.description));
+  if (p.lede) full.push("", flat(p.lede));
+  for (const s of p.sections || []) {
+    full.push("", `### ${s[0]}`);
+    if (s[2]) full.push(flat(s[2]));
+    for (const it of s[1] || []) full.push(`- ${flat(it)}`);
+  }
+  for (const c of p.cards || []) full.push(`- ${c[0]} (${c[1]}): ${c[2].join(", ")}`);
+  if (p.faq && p.faq.length) { full.push("", "### Questions and answers"); for (const [q, a] of p.faq) full.push("", `Q: ${q}`, `A: ${flat(a)}`); }
+  full.push("");
+}
+full.push("## Contact", `- Book a free 15-minute call: ${BOOK}`, "- Email: tai@taipreneur.com", "- WhatsApp / phone: +91 80846 30858", "");
+fs.writeFileSync(path.join(ROOT, "public/llms-full.txt"), full.join("\n"));
 console.log("pages generated:", PAGES.map((p) => p.slug).join(", "));

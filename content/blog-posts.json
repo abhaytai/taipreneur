@@ -14,7 +14,8 @@
     "description": "Lessons from Rangan Mohan's masterclass for small businesses: 4 questions to start with, how to grow, what to cut, and how to make a plan stick.",
     "tag": "Business",
     "date": "2026-10-13",
-    "source": "~/Taipreneur/Learning/rangan-mohan-business-planning-master-class.md and rangan-mohan-voice-notes.md"
+    "source": "~/Taipreneur/Learning/rangan-mohan-business-planning-master-class.md and rangan-mohan-voice-notes.md",
+    "updated": "2026-12-01"
   },
   {
     "slug": "follow-the-ai-money",
@@ -39,7 +40,8 @@
     "description": "A month of AI news in plain English: cheaper model tiers, agents doing real work, the safety holes to close, and where small builders should look next.",
     "tag": "AI",
     "date": "2026-10-13",
-    "source": "Telegram @tech; summaries in ~/Taipreneur/Learning/Telegram/tech/"
+    "source": "Telegram @tech; summaries in ~/Taipreneur/Learning/Telegram/tech/",
+    "updated": "2026-12-01"
   },
   {
     "slug": "inside-sales-guide",
@@ -47,7 +49,8 @@
     "description": "What inside sales really is, from first call to an active customer, with a worked logistics example: discovery, pitch, objections, demo and target maths.",
     "tag": "Careers",
     "date": "2026-10-14",
-    "source": "~/Taipreneur/Job-Contribute/Delhivery Interview/interview-prep.md (generalised; personal details removed)"
+    "source": "~/Taipreneur/Job-Contribute/Delhivery Interview/interview-prep.md (generalised; personal details removed)",
+    "updated": "2026-12-01"
   },
   {
     "slug": "ai-engineering-guide",
@@ -55,7 +58,8 @@
     "description": "How LLMs work, how to prompt them, how agents are built, and the software basics behind them: SDLC, access control, production readiness and testing.",
     "tag": "AI",
     "date": "2026-10-26",
-    "source": "Own learning notes on AI engineering (generalised; no company or client details)"
+    "source": "Own learning notes on AI engineering (generalised; no company or client details)",
+    "updated": "2026-12-01"
   },
   {
     "slug": "get-your-college-recommended-by-ai",
@@ -63,7 +67,8 @@
     "description": "What AI assistants look at before they name a college, what Google and OpenAI say, and a seven-step checklist any college can do this month.",
     "tag": "SEO, GEO and AEO",
     "date": "2026-10-26",
-    "source": "Google Search Central (AI features and your website), OpenAI Help Center (Publishers and developers FAQ), Aggarwal et al. 2023 (GEO, arXiv 2311.09735); checked 26 Oct 2026"
+    "source": "Google Search Central (AI features and your website), OpenAI Help Center (Publishers and developers FAQ), Aggarwal et al. 2023 (GEO, arXiv 2311.09735); checked 26 Oct 2026",
+    "updated": "2026-12-01"
   },
   {
     "slug": "orchestration-layer-ai-agents",
@@ -71,7 +76,8 @@
     "description": "What an orchestration layer does for AI agents, its 8 parts, when to use one agent or many, and commented Python you can build on today.",
     "tag": "AI",
     "date": "2026-10-30",
-    "source": "Researched 30 Oct 2026 from primary sources (Anthropic, OpenAI, Google ADK, Cognition, LangGraph, Temporal, arXiv papers); notes in ~/Taipreneur/Learning/AI/orchestration-layer-research.md"
+    "source": "Researched 30 Oct 2026 from primary sources (Anthropic, OpenAI, Google ADK, Cognition, LangGraph, Temporal, arXiv papers); notes in ~/Taipreneur/Learning/AI/orchestration-layer-research.md",
+    "updated": "2026-12-01"
   },
   {
     "slug": "ai-engineer-interview-guide",
@@ -79,7 +85,8 @@
     "description": "What AI and prompt engineer interviews test: a live extraction task, failure debugging, metrics maths, runnable Python and 34 model answers.",
     "tag": "Careers",
     "date": "2026-10-30",
-    "source": "Abhay's own AI engineering interview prep notes (~/Taipreneur/Job-Contribute/), with company and domain details removed"
+    "source": "Abhay's own AI engineering interview prep notes (~/Taipreneur/Job-Contribute/), with company and domain details removed",
+    "updated": "2026-12-01"
   },
   {
     "slug": "builders-brokers-recommended-by-ai",
@@ -96,7 +103,8 @@
     "tag": "AI automation",
     "date": "2026-10-31",
     "image": "/blog/img/choose-ai-automation-agency-india/agency-scorecard-hero.webp",
-    "source": "Inspired by myhai.in/blog/how-to-choose-ai-automation-agency-india (credited); own lessons from Taipreneur/problem-log.md, offer.md; prompt Taipreneur/prompts/2026-10-31-choose-ai-automation-agency-blog.md"
+    "source": "Inspired by myhai.in/blog/how-to-choose-ai-automation-agency-india (credited); own lessons from Taipreneur/problem-log.md, offer.md; prompt Taipreneur/prompts/2026-10-31-choose-ai-automation-agency-blog.md",
+    "updated": "2026-12-01"
   },
   {
     "slug": "ai-outbound-system-7-steps",
@@ -114,7 +122,8 @@
     "tag": "AI automation",
     "date": "2026-11-01",
     "image": "/blog/img/why-colleges-lose-admission-enquiries/enquiry-leak-timeline-hero.webp",
-    "source": "Harvard Business Review (2011) on lead response time, Meta WhatsApp Business Platform pricing docs, Taipreneur's own Enquiry Desk offer; researched 1 Nov 2026"
+    "source": "Harvard Business Review (2011) on lead response time, Meta WhatsApp Business Platform pricing docs, Taipreneur's own Enquiry Desk offer; researched 1 Nov 2026",
+    "updated": "2026-12-01"
   },
   {
     "slug": "automate-instagram-comment-to-dm",
@@ -130,7 +139,8 @@
     "title": "How to Increase Black Friday Sales: 13 Practical Tips",
     "description": "13 practical Black Friday ideas: build early interest, segment your email list, fix landing pages, and create offers and bundles that stay profitable.",
     "tag": "Business",
-    "date": "2026-11-06"
+    "date": "2026-11-06",
+    "updated": "2026-12-01"
   },
   {
     "slug": "best-business-movies-for-founders",
@@ -138,7 +148,8 @@
     "description": "15 business, sales and finance films ranked for founders: ratings, swearing level, what to learn and where to watch in India. Checked 8 Nov 2026.",
     "tag": "Business",
     "date": "2026-11-08",
-    "source": "Own research on 8 Nov 2026: IMDb, Rotten Tomatoes, content guides, JustWatch India (credited on the page)"
+    "source": "Own research on 8 Nov 2026: IMDb, Rotten Tomatoes, content guides, JustWatch India (credited on the page)",
+    "updated": "2026-12-01"
   },
   {
     "slug": "meta-developers-what-you-can-build",
@@ -147,7 +158,8 @@
     "tag": "AI automation",
     "date": "2026-11-23",
     "image": "/blog/img/meta-developers-what-you-can-build/meta-developers-map-hero.webp",
-    "source": "Meta for Developers docs and blog (read 23 Nov 2026); Taipreneur/research/meta-developers/; Taipreneur/prompts/2026-11-23-meta-developers-blog.md"
+    "source": "Meta for Developers docs and blog (read 23 Nov 2026); Taipreneur/research/meta-developers/; Taipreneur/prompts/2026-11-23-meta-developers-blog.md",
+    "updated": "2026-12-01"
   },
   {
     "slug": "how-agencies-grew-from-zero-to-one",
@@ -156,7 +168,8 @@
     "tag": "Business",
     "date": "2026-11-23",
     "image": "/blog/img/how-agencies-grew-from-zero-to-one/how-agencies-grew-hero.webp",
-    "source": "Web research 23 Nov 2026 (40 linked sources); draft in ~/Taipreneur/Taipreneur/drafts/how-agencies-grew-from-zero-to-one/"
+    "source": "Web research 23 Nov 2026 (40 linked sources); draft in ~/Taipreneur/Taipreneur/drafts/how-agencies-grew-from-zero-to-one/",
+    "updated": "2026-12-01"
   },
   {
     "slug": "qualify-a-lead-in-3-minutes",
@@ -165,7 +178,8 @@
     "tag": "Business",
     "date": "2026-11-24",
     "image": "/blog/img/qualify-a-lead-in-3-minutes/three-qualifying-questions-hero.webp",
-    "source": "Short sales training clip transcript Abhay shared in chat, 24 Nov 2026 (speaker unnamed); rewritten with own examples"
+    "source": "Short sales training clip transcript Abhay shared in chat, 24 Nov 2026 (speaker unnamed); rewritten with own examples",
+    "updated": "2026-12-01"
   },
   {
     "slug": "only-5-ways-to-get-customers",
@@ -174,7 +188,8 @@
     "tag": "Business",
     "date": "2026-11-24",
     "image": "/blog/img/only-5-ways-to-get-customers/five-ways-hero.webp",
-    "source": "Hormozi $100M Leads (Core Four, lead getters); SparkToro State of Digital Agencies 2024/2025; Redline Digital Clutch review analysis; researched 24 Nov 2026"
+    "source": "Hormozi $100M Leads (Core Four, lead getters); SparkToro State of Digital Agencies 2024/2025; Redline Digital Clutch review analysis; researched 24 Nov 2026",
+    "updated": "2026-12-01"
   },
   {
     "slug": "is-qnet-a-scam-or-legit",
@@ -183,6 +198,7 @@
     "tag": "Business",
     "date": "2026-11-29",
     "image": "/blog/img/is-qnet-a-scam-or-legit/qnet-scam-or-legit-hero.webp",
-    "source": "First-hand accounts from colleagues (Nov 2026); ED/police/court news via Moneylife, ThePrint, Business Standard, Deccan Chronicle; SFIO report; researched 28-29 Nov 2026"
+    "source": "First-hand accounts from colleagues (Nov 2026); ED/police/court news via Moneylife, ThePrint, Business Standard, Deccan Chronicle; SFIO report; researched 28-29 Nov 2026",
+    "updated": "2026-12-01"
   }
 ]

@@ -100,6 +100,8 @@ function homePostsHtml(posts) {
           </a>`).join("\n") + "\n";
 }
 
+const SAME_AS = ["https://www.linkedin.com/in/taipreneur/", "https://www.instagram.com/taipreneur/", "https://x.com/taipreneur", "https://www.youtube.com/@taipreneur", "https://www.facebook.com/taipreneur/", "https://www.reddit.com/r/taipreneur/", "https://github.com/abhaytai"];
+
 // Structured data for a post: BlogPosting + breadcrumb. Written between ld markers in <head>.
 function postLd(p) {
   const url = `https://taipreneur.com/${p.slug}`;
@@ -109,8 +111,8 @@ function postLd(p) {
       datePublished: p.date, dateModified: p.updated || p.date, inLanguage: "en",
       mainEntityOfPage: url, url, image: p.image ? `https://taipreneur.com${p.image}` : "https://taipreneur.com/img/og-taipreneur.png",
       articleSection: p.tag,
-      author: { "@type": "Person", "@id": "https://taipreneur.com/about#abhay", name: "Abhay Tai", url: "https://taipreneur.com/about" },
-      publisher: { "@type": "Organization", "@id": "https://taipreneur.com/#org", name: "Taipreneur Agency", url: "https://taipreneur.com/" },
+      author: { "@type": "Person", "@id": "https://taipreneur.com/about#abhay", name: "Abhay Tai", jobTitle: "AI & Automation Consultant", description: "Abhay Tai runs Taipreneur in Bangalore and is the former founder of Synkerr.", url: "https://taipreneur.com/about", sameAs: SAME_AS },
+      publisher: { "@type": "Organization", "@id": "https://taipreneur.com/#org", name: "Taipreneur Agency", alternateName: "Taipreneur", url: "https://taipreneur.com/", logo: "https://taipreneur.com/img/logo-square-512.png", description: "Taipreneur = Tech + AI + Entrepreneurship. A digital agency in Bangalore, India, run by Abhay Tai, former founder of Synkerr.", sameAs: SAME_AS },
     },
     {
       "@type": "BreadcrumbList", itemListElement: [
