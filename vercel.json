@@ -6,14 +6,6 @@
   "framework": "create-react-app",
   "rewrites": [
     {
-      "source": "/wa-inbox",
-      "destination": "/wa-inbox/index.html"
-    },
-    {
-      "source": "/wa-inbox/",
-      "destination": "/wa-inbox/index.html"
-    },
-    {
       "source": "/website-development",
       "destination": "/website-development/index.html"
     },
@@ -36,6 +28,14 @@
     {
       "source": "/ai-automation/",
       "destination": "/ai-automation/index.html"
+    },
+    {
+      "source": "/30-days-startups",
+      "destination": "/30-days-startups/index.html"
+    },
+    {
+      "source": "/30-days-startups/",
+      "destination": "/30-days-startups/index.html"
     },
     {
       "source": "/seo-geo-aeo",
@@ -92,6 +92,14 @@
     {
       "source": "/brochure/",
       "destination": "/brochure/index.html"
+    },
+    {
+      "source": "/wa-inbox",
+      "destination": "/wa-inbox/index.html"
+    },
+    {
+      "source": "/wa-inbox/",
+      "destination": "/wa-inbox/index.html"
     },
     {
       "source": "/demo",
