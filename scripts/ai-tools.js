@@ -110,8 +110,18 @@ function page(tools) {
   const { jump, sections, regions, nCountries, nFree } = body(tools);
   const title = "369 AI Tools by Taipreneur";
   const desc = "369 AI tools that work today, sorted by what they help you do: write, research, design, sell, code and run a business. Each with a link and an example.";
+  const pageUrl = "https://taipreneur.com/ai-tools";
   const ld = {
-    "@context": "https://schema.org", "@type": "ItemList", name: title, numberOfItems: tools.length,
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "CollectionPage", "@id": pageUrl, url: pageUrl, name: title, description: desc, dateModified: CHECKED, inLanguage: "en", isPartOf: { "@id": "https://taipreneur.com/#site" }, author: { "@id": "https://taipreneur.com/about#abhay" }, mainEntity: { "@id": `${pageUrl}#list` } },
+      { "@type": "ItemList", "@id": `${pageUrl}#list`, name: title, numberOfItems: tools.length,
+        itemListElement: tools.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: t.url })) },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://taipreneur.com/" },
+        { "@type": "ListItem", position: 2, name: "Blog", item: "https://taipreneur.com/blog" },
+        { "@type": "ListItem", position: 3, name: title, item: pageUrl } ] },
+    ],
   };
   return `<!doctype html>
 <html lang="en">

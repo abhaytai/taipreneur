@@ -20,7 +20,7 @@
   "scripts": {
     "start": "react-scripts start",
     "update-ads": "curl -L https://srv.adstxtmanager.com/19390/taipreneur.com.com > public/ads.txt",
-    "build": "npm run update-ads && react-scripts build",
+    "build": "npm run update-ads && react-scripts build && node scripts/minify-assets.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "blog": "node scripts/blog.js",

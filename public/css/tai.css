@@ -267,6 +267,7 @@ form.enquiry{background:var(--white);border:1px solid var(--line);border-radius:
 .foot-giant{display:block;margin-top:56px;font:800 clamp(52px,15vw,212px)/.82 var(--f-display);font-stretch:84%;letter-spacing:-.015em;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px #2c4677;user-select:none}
 .foot-giant .t{-webkit-text-stroke-color:#7a3140}
 .foot-base{margin-top:48px;padding-top:20px;border-top:1px solid #23395f;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.foot-base a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
 
 /* Inner pages (service, sector, projects, brochure) */

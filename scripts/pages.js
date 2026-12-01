@@ -197,7 +197,19 @@ const PAGES = [
       ["Octopus Estates", "Real estate", ["Digital marketing", "Lead automation"]],
       ["Alphabet Chess", "Chess education, USA", ["Website", "Automation"]],
     ],
-    sections: [["Want results like these?", ["Book a free 15-minute call and we will tell you where to start."]]],
+    sections: [
+      ["How a Taipreneur project runs", [
+        "Free 15-minute call: we learn your goal, your audience and where enquiries are lost today.",
+        "Audit: we check your website, ads, tracking and follow-up for the biggest leaks.",
+        "Fix and build: conversion tracking, enquiry-focused pages, instant WhatsApp follow-up and call booking.",
+        "Grow: [Google and Meta campaigns](/digital-marketing) plus [SEO, GEO and AEO](/seo-geo-aeo) so you are found on Google and in AI answers.",
+        "Report: we count enquiries through to booked calls or visits, not just clicks.",
+      ]],
+      ["What we do for colleges", ["Admission enquiries, faster replies and counselling-call booking. See [digital marketing for colleges](/education-digital-marketing) and the post on [why colleges lose admission enquiries](/why-colleges-lose-admission-enquiries)."]],
+      ["What we do for real estate", ["Property enquiries turned into booked site visits. See [lead generation for real estate](/real-estate-lead-generation) and how [builders and brokers get recommended by AI](/builders-brokers-recommended-by-ai)."]],
+      ["Services behind these projects", ["[Website development](/website-development), [digital marketing](/digital-marketing), [AI automation](/ai-automation) and [SEO, GEO and AEO](/seo-geo-aeo). Founders can also [build an MVP in 30 days](/build-mvp-in-30-days)."]],
+      ["Want results like these?", ["Book a free 15-minute call and we will tell you where to start."]],
+    ],
     faq: [],
     related: ["education-digital-marketing", "real-estate-lead-generation", "seo-geo-aeo"],
   },
@@ -331,7 +343,7 @@ const FOOTER = `<footer class="foot"><div class="wrap"><div class="foot-grid">
 <div><h4>Services</h4><ul><li><a href="/website-development">Website development</a></li><li><a href="/digital-marketing">Digital marketing</a></li><li><a href="/ai-automation">AI automation</a></li><li><a href="/seo-geo-aeo">SEO, GEO and AEO</a></li><li><a href="/build-mvp-in-30-days">Build MVP in 30 Days</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="/about">About</a></li><li><a href="/faq">FAQ</a></li><li><a href="/projects">Projects</a></li><li><a href="/education-digital-marketing">For colleges</a></li><li><a href="/real-estate-lead-generation">For real estate</a></li><li><a href="/brochure">Brochure</a></li><li><a href="/blog">Blog</a></li></ul></div>
 <div><h4>Contact</h4><ul><li><a href="mailto:tai@taipreneur.com">tai@taipreneur.com</a></li><li><a href="${WA}">+91 80846 30858</a></li></ul></div>
-</div><span class="foot-giant" aria-hidden="true"><span class="t">TAI</span>PRENEUR</span><div class="foot-base"><span>© 2026 Taipreneur Agency</span><span>Bangalore, India</span></div></div></footer>`;
+</div><span class="foot-giant" aria-hidden="true"><span class="t">TAI</span>PRENEUR</span><div class="foot-base"><span>© 2026 Taipreneur Agency</span><span><a href="/privacy-policy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/data-deletion">Data deletion</a> · Bangalore, India</span></div></div></footer>`;
 
 function jsonld(p) {
   const url = `https://taipreneur.com/${p.slug}`;
