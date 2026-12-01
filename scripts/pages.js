@@ -168,7 +168,7 @@ const PAGES = [
     h1: "About Taipreneur and Abhay Tai",
     lede: "Taipreneur helps colleges, real estate teams and growing businesses get found on Google and in AI answers, and turn enquiries into booked appointments. It is run by Abhay Tai from Bangalore, India, author of the book 369 Tai Quotes.",
     sections: [
-      ["What is Taipreneur's vision?", [], "Taipreneur is technology, AI and entrepreneurship working together. Our vision is to help businesses grow 10x faster by implementing technology, AI and an entrepreneurial mindset."],
+      ["What is Taipreneur's vision?", [], "Taipreneur = Tech + AI + Entrepreneurship. Our vision is to help businesses grow 10x faster by implementing technology, AI and an entrepreneurial mindset."],
       ["What is Taipreneur's mission?", [], "Our mission is to help 100 businesses turn more of their enquiries into booked appointments by the end of 2027."],
       ["What are Taipreneur's objectives?", [
         "Get you leads fast with paid ads: we run Google and Meta ads built to bring enquiries that become customers, not just form fills, and send real outcomes back to the ad platforms so the budget follows what works.",
