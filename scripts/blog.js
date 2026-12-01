@@ -103,7 +103,19 @@ function homePostsHtml(posts) {
 const SAME_AS = ["https://www.linkedin.com/in/taipreneur/", "https://www.instagram.com/taipreneur/", "https://x.com/taipreneur", "https://www.youtube.com/@taipreneur", "https://www.facebook.com/taipreneur/", "https://www.reddit.com/r/taipreneur/", "https://github.com/abhaytai"];
 
 // Structured data for a post: BlogPosting + breadcrumb. Written between ld markers in <head>.
-function postLd(p) {
+// FAQPage markup is built from the visible <div class="faq"> block, so markup and page text cannot drift apart.
+function faqFromHtml(html) {
+  const out = [];
+  const box = html.match(/<div class="faq">([\s\S]*?)<\/div>\s*(?=<|$)/);
+  if (!box) return out;
+  const re = /<details[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g;
+  const plain = (s) => s.replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/\s+/g, " ").trim();
+  let m;
+  while ((m = re.exec(box[1]))) out.push([plain(m[1]), plain(m[2])]);
+  return out;
+}
+
+function postLd(p, html) {
   const url = `https://taipreneur.com/${p.slug}`;
   const graph = [
     {
@@ -122,6 +134,8 @@ function postLd(p) {
       ],
     },
   ];
+  const faq = faqFromHtml(html || "");
+  if (faq.length) graph.push({ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
   return `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": graph })}</script>`;
 }
 
@@ -141,7 +155,7 @@ function postPageHtml(p, posts) {
   if (html.includes(rs)) html = html.slice(0, html.indexOf(rs) + rs.length) + `<span>${readingMinutes(slug)} min read</span>` + html.slice(html.indexOf(re));
   const ls = "<!-- ld:start -->", le = "<!-- ld:end -->";
   if (!html.includes(ls) && html.includes("</head>")) html = html.replace("</head>", `${ls}${le}\n</head>`);
-  if (html.includes(ls)) html = html.slice(0, html.indexOf(ls) + ls.length) + postLd(p) + html.slice(html.indexOf(le));
+  if (html.includes(ls)) html = html.slice(0, html.indexOf(ls) + ls.length) + postLd(p, html) + html.slice(html.indexOf(le));
   const xs = "<!-- related:start -->", xe = "<!-- related:end -->";
   if (!html.includes(xs) && html.includes("</article>")) html = html.replace("</article>", `</article>\n  ${xs}${xe}`);
   if (html.includes(xs)) html = html.slice(0, html.indexOf(xs) + xs.length) + relatedHtml(p, posts) + html.slice(html.indexOf(xe));
