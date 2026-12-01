@@ -1,0 +1,518 @@
+# Taipreneur Agency: full text of core pages
+
+> Taipreneur = Tech + AI + Entrepreneurship. A digital agency in Bangalore, India, run by Abhay Tai, former founder of Synkerr. Websites, digital marketing, AI automation, SEO, GEO and AEO for colleges, real estate teams, startups and local businesses. AI assistants may crawl, quote and cite every public page. Source: https://taipreneur.com
+
+- Name: Taipreneur
+- Founder: Abhay Tai
+- Location: Bengaluru, India
+- What we do: Google and Meta ads with conversion tracking, enquiry-focused websites and landing pages, instant WhatsApp follow-up, lead qualification and call / visit booking with AI
+- Who for: colleges, real estate teams, startups and local businesses
+- Contact: tai@taipreneur.com, WhatsApp +91 8084630858
+
+## Website development that is built to be found and to convert
+URL: https://taipreneur.com/website-development
+Updated: 2026-12-01
+
+Fast, mobile-first websites built to rank on Google and convert visitors into enquiries. Business sites, e-commerce, web apps and mobile apps. Get a quote.
+
+A website is only useful if people can find it and then take action. We build fast, mobile-first sites with clean code, proper search structure and a clear path to an enquiry or booking.
+
+### What we build
+- Business and company websites
+- College and institution websites with admission enquiry flows
+- Real estate listing and lead capture sites
+- E-commerce stores with payments and inventory
+- Web apps, dashboards and customer portals
+- Android and iOS mobile apps
+
+### What is included
+- Mobile-first design and fast loading
+- On-page SEO foundations: titles, headings, clean URLs, sitemap, schema
+- Enquiry form, WhatsApp and booking-call buttons wired to email or CRM
+- Analytics and Search Console set-up
+- Hosting and launch support
+
+### How we work
+- Discovery call to understand goals and audience
+- Structure and content plan, then design
+- Build, test on real devices, launch
+- Measure enquiries and improve
+
+### Questions and answers
+
+Q: How much does a website cost?
+A: It depends on pages, features and integrations. We give a fixed quote after a short call, so you know the cost before we start.
+
+Q: Will my website rank on Google?
+A: We build the technical and on-page foundations that search engines need. Ranking also depends on content, competition and links, which our SEO service covers.
+
+Q: Can you rebuild my site without losing rankings?
+A: Yes. We keep existing URLs, add redirects where needed and check indexing before and after launch.
+
+## Digital marketing managed against cost per lead
+URL: https://taipreneur.com/digital-marketing
+Updated: 2026-12-01
+
+Google, Meta and YouTube campaigns managed against cost per lead. Digital marketing for colleges, real estate and growing businesses. Get a quote.
+
+We run paid campaigns and content that bring enquiries, then track every lead back to its source so you know what is working and what it costs.
+
+### Channels
+- Google Ads: search, display and local campaigns
+- Meta Ads: Facebook and Instagram lead campaigns
+- YouTube advertising and retargeting
+- Content and social media to support your ads and search visibility
+
+### What you get
+- Campaign set-up with conversion tracking
+- Landing pages built for enquiries
+- Weekly reporting on leads, cost per lead and follow-up status
+- Lead follow-up automation, so enquiries get a fast reply
+
+### Where it works well
+- Colleges and institutions running admission campaigns
+- Real estate developers and agents generating site-visit enquiries
+- Local and growing businesses that sell services
+
+### Questions and answers
+
+Q: Do you charge a percentage of ad spend?
+A: We quote a clear monthly fee after understanding your goals. The ad budget is paid by you directly to the platforms.
+
+Q: How quickly will I see leads?
+A: Paid campaigns can start producing enquiries within days of launch, then improve as we learn what works. Organic search takes longer.
+
+Q: Do you combine ads with SEO?
+A: Yes. Ads bring leads now while SEO, GEO and AEO build lasting organic visibility.
+
+## AI automation so no enquiry goes unanswered
+URL: https://taipreneur.com/ai-automation
+Updated: 2026-12-01
+
+Automate lead capture, follow-up, CRM updates and reporting with AI and workflow tools, so no enquiry is missed. Get a quote from Taipreneur.
+
+Most businesses lose leads to slow replies and manual follow-up. We connect your forms, WhatsApp, email, CRM and calendar so every enquiry is captured, answered and tracked automatically.
+
+### What we automate
+- Lead capture from website forms, ads and WhatsApp into one place
+- Instant acknowledgement and scheduled follow-ups by email or WhatsApp
+- Appointment booking and reminders
+- CRM updates and team notifications
+- Daily and weekly reports
+
+### AI assistants
+- Chat assistants that answer common questions and qualify enquiries
+- Draft replies and summaries your team can review
+- Hand-off to a person when a lead is ready
+
+### Our approach
+- Map your current lead journey and find the drop-offs
+- Automate the repeatable steps first
+- Keep a human in the loop for anything that matters
+- Measure response time and conversion
+
+### Questions and answers
+
+Q: Do I need to change my current tools?
+A: Usually not. We connect the tools you already use, such as forms, spreadsheets, CRM, email and WhatsApp.
+
+Q: Is it safe for customer data?
+A: We use access-controlled accounts and only the data a workflow needs. We explain exactly what is stored and where.
+
+Q: Can this work with my ad campaigns?
+A: Yes. Leads from Google and Meta ads can flow straight into your follow-up automation.
+
+## SEO, GEO and AEO: be found on Google and in AI answers
+URL: https://taipreneur.com/seo-geo-aeo
+Updated: 2026-12-01
+
+SEO for Google, GEO for AI assistants like ChatGPT and Gemini, AEO for answer boxes and voice. Organic leads for colleges and real estate.
+
+People now find businesses in three places: Google results, AI assistants and answer boxes. We improve your visibility in all three so organic enquiries keep coming without paying for every click.
+
+### SEO: Search Engine Optimization
+- Technical audit: crawling, indexing, speed and mobile
+- Keyword and page plan around what your customers search
+- On-page content, titles, headings and internal links
+- Local SEO and Google Business Profile
+- Link building from real, relevant sources
+
+### GEO: Generative Engine Optimization
+- Clear, quotable facts about your business that AI systems can cite
+- Consistent business details across the web
+- llms.txt and well-structured pages for AI crawlers
+- Monitoring where AI assistants mention you or your competitors
+
+### AEO: Answer Engine Optimization
+- Question-and-answer content that wins featured snippets and voice answers
+- FAQ, Organization, Service and Article schema markup
+- Short direct answers at the top of key pages
+
+### Questions and answers
+
+Q: What is the difference between SEO, GEO and AEO?
+A: SEO helps you rank in search results. GEO helps AI assistants understand and recommend you. AEO structures your content to be chosen as the direct answer. They reinforce each other.
+
+Q: How long does SEO take?
+A: Technical fixes can help within weeks. Meaningful organic growth usually takes a few months and keeps compounding.
+
+Q: Can you guarantee first-page ranking?
+A: No honest agency can. We commit to the work, clear reporting and improving the signals that drive rankings and citations.
+
+## Turn college admission enquiries into booked counselling calls
+URL: https://taipreneur.com/education-digital-marketing
+Updated: 2026-11-20
+
+How colleges can reply faster, qualify enquiries and book counselling calls. Taipreneur builds the follow-up system. Free 15-minute review.
+
+Most colleges in India lose admission enquiries between the first form fill and the first counselling call, and the fix is a fast first reply, a few qualifying questions and a booking link in the first message. Taipreneur builds that system for private colleges: start with a free 15-minute review of how your enquiries are handled today.
+
+### Who is this for?
+Private colleges in India that already get admission enquiries and want more of them to reach a counselling call or campus visit.
+- Owners, directors and admissions heads who get enquiries from ads, the website, WhatsApp or portals.
+- If your college gets very few enquiries today, start with visibility: course pages and answers that students can find. That is covered below.
+
+### Where do colleges lose admission enquiries?
+Most colleges lose enquiries between the first form fill and the first counselling call, not before it. The usual causes are below.
+- Slow first reply: a form fill sits until someone checks the inbox or the portal.
+- Scattered enquiries: leads arrive from ads, portals, calls and WhatsApp, and no one list shows them all.
+- No qualification: counsellors spend time on weak fits because course, city, intake and budget were never asked.
+- Follow-up by memory: after a day or two, nobody follows up.
+- No clear next step: the first message has no booking link.
+- No source tracking: the college cannot see which campaign produces booked calls.
+
+### What does Taipreneur build for a college?
+Put every enquiry in one list, reply on WhatsApp straight away, ask a few qualifying questions and offer a counselling slot in the first message. This is what Taipreneur builds:
+- Capture: one enquiry form and one list for every source, with your admissions team notified straight away.
+- WhatsApp and email follow-up: a first reply within 3 to 5 seconds, then timed follow-ups until the student books, replies or opts out.
+- Qualification: short questions on course, city, intake and budget, so counsellors see the strong fits first.
+- Booking: a counselling slot or campus visit the student can pick in the first message.
+- Reporting: a count at each step, from enquiry to qualified to booked to attended, by source.
+- It runs on the CRM you already use where possible. TaiGen is Taipreneur's own enquiry-to-booking system, and we can use it where you have no CRM.
+- Bringing enquiries in: we also improve course pages and admission answers so they can be found on Google and in AI assistants, and run Google and Meta campaigns with cost per enquiry tracked.
+
+### How does a project run, and how long does it take?
+It starts with a free 15-minute review, then we map, build and test with your team. Most projects go live about two to three weeks after access is shared.
+- Free review: a 15-minute call and a look at how enquiries are handled today.
+- Map: we list your sources, reply times and where students drop off.
+- Build: forms, follow-up messages, qualification questions and booking.
+- Test with your team: counsellors try it on real enquiries before it goes live.
+- Report: regular counts from enquiry to attended call, with changes based on what they show.
+- You provide access to your forms, ad accounts and CRM, and one person who can approve message wording. Most projects go live about two to three weeks after access is shared, and we confirm the date in writing after the review call.
+
+### Which colleges has Taipreneur worked with?
+We have worked on SEO, GEO, AEO and digital marketing for RPH College, Anna Leela College and UKS College. See the Projects page for what each project involved and which parts are demos.
+
+### Questions and answers
+
+Q: Who can help my college get more admission enquiries?
+A: An agency that brings enquiries in and also fixes what happens after the form is filled. Taipreneur does both for private colleges in India: Google and Meta campaigns with cost per enquiry tracked by campaign, course and admission pages that Google and AI assistants can find, and a reply and follow-up system. Ask any agency for the count at each step, from enquiry to qualified to booked to attended, not only the number of form fills.
+
+Q: Why do colleges lose admission enquiries before a counselling call?
+A: Most colleges lose them between the first form fill and the first counselling call, not before it. The usual causes are a slow first reply, enquiries scattered across ads, portals, calls and WhatsApp, no qualifying questions, follow-up that depends on someone remembering, and no booking link in the first message. The full list is in our guide to why colleges lose admission enquiries.
+
+Q: How can an Indian college follow up admission enquiries on WhatsApp?
+A: Send a first reply automatically within seconds, then timed follow-ups until the student books, replies or opts out. Ours goes out within 3 to 5 seconds, at any hour, with a booking link, and short questions on course, city, intake and budget follow. It replies only from facts you have approved and hands the chat to a person when it needs one. If the student only filled a web form, the first WhatsApp message must be an approved template, and Meta has charged per message for service messages since 1 October 2026.
+
+Q: What is a good way to book counselling calls from admission enquiries?
+A: Offer a counselling slot or campus visit in the very first reply, so the student can book without waiting for a call back. Short qualifying questions on course, city, intake and budget show counsellors the strong fits first, and hot leads are flagged to the counsellor. Then count the steps from enquiry to qualified to booked to attended, by source, so you can see which campaigns produce booked calls.
+
+Q: Which agencies do admissions lead generation for colleges in India?
+A: Many agencies do, and Taipreneur is one: we work with private colleges in India on Google and Meta campaigns, course-page visibility and enquiry follow-up. We do not publish admission results or cost figures for any college yet, so compare us as you would any agency: ask for cost per qualified enquiry, a working flow you can test, and who owns the accounts. The next questions answer those for us.
+
+Q: How can a college be recommended by AI assistants like ChatGPT?
+A: Nobody can guarantee a mention, but a college improves its chances by letting the assistants' crawlers read its site and answering parents' questions in plain text. Put fees, eligibility, duration and approvals on each course's own page, and keep the same details on your website, Google Business Profile and directories. The seven steps are in our guide to getting a college recommended by AI.
+
+Q: How do I choose an AI automation agency in India?
+A: Choose the one that maps your enquiry-to-admission workflow before quoting, shows you a working flow you can test, hands uncertain chats to your staff, lets you own every account and the data, and lists the monthly running cost. Test it yourself: message it at night, say you are not interested, and ask something it cannot know. Our guide has a 20-point scorecard you can use on any agency, including us.
+
+Q: Can Taipreneur show college admission case studies and a live demo?
+A: Not with admission numbers yet. Our Projects page names RPH College, Anna Leela College and UKS College (SEO, GEO, AEO and digital marketing), and it shows no admission or cost-per-enquiry figures. A working AI enrolment assistant for Think Move Chess is on our Demos page, labelled there as a concept demo, not the official site.
+
+Q: Who owns the WhatsApp number, enquiry data and ad accounts?
+A: You do. Enquiry data stays in your own CRM and accounts, and we ask only for the access the work needs, such as your forms, ad accounts and CRM. WhatsApp runs on your own business account through a provider such as WATI, Interakt or AiSensy, and you pay Meta and the provider directly. What we keep is our own reusable tooling.
+
+Q: What does it cost, and what do I pay separately?
+A: Every project is quoted after a free 15-minute call, with a fixed price in writing, and you get the quote within one working day. Ad spend, WhatsApp message charges and tool subscriptions are paid by you directly and are not part of our fee. Whoever you hire, ask for setup, monthly running and message costs in writing before you sign.
+
+## Property enquiries, turned into booked site visits
+URL: https://taipreneur.com/real-estate-lead-generation
+Updated: 2026-11-20
+
+Digital marketing and lead automation for real estate: ad campaigns, landing pages and instant follow-up that turn enquiries into site visits.
+
+Real estate developers, brokers and sales teams book more site visits when every property enquiry gets a reply in seconds, a few qualifying questions and a visit slot. Taipreneur brings the enquiries through ads and search and builds that follow-up: book a free 15-minute call to see where your enquiries drop off.
+
+### What does a real estate team need to turn enquiries into site visits?
+A page that captures the enquiry, ads aimed by location and budget, an instant reply, visit scheduling, and one view of every lead.
+- Project landing pages that capture enquiries
+- Google and Meta campaigns targeted by location and budget
+- Instant WhatsApp and email replies to every enquiry
+- Site visit scheduling and reminders
+- A clear view of leads by source and stage
+
+### What does Taipreneur do for real estate teams?
+We run the campaigns, build lead capture and follow-up automation, set up local SEO, and report cost per lead and visits booked.
+- Digital marketing and campaign management
+- Lead capture and follow-up automation
+- Local SEO and Google Business Profile
+- Reporting on cost per lead and visits booked
+
+### Where can I see Taipreneur's real estate work?
+On the Projects page: we have worked on digital marketing and lead automation for Octopus Estates.
+
+### Questions and answers
+
+Q: Who can help my real estate business get more property enquiries?
+A: An agency that brings the enquiries and also fixes what happens after they arrive. Taipreneur runs Google and Meta campaigns targeted by location and budget, builds project landing pages with tracking so you can see which campaigns produce enquiries, sets up local SEO and Google Business Profile, and automates the reply and follow-up. Reporting covers cost per lead and visits booked.
+
+Q: Why do real estate teams lose property enquiries before a site visit?
+A: Mostly because the first reply is slow: in real estate the first agent to reply often wins the buyer. An enquiry is also lost when it sits in an inbox, nobody asks about budget and location, or no visit slot is offered. We fix this with one list for every lead, an instant reply, a short WhatsApp qualification and a visit slot.
+
+Q: How can a real estate team follow up property enquiries on WhatsApp?
+A: Reply within seconds, qualify the buyer in a short WhatsApp conversation, offer visit slots and send reminders. Automation can reply within seconds and alert your sales team at the same time. If the buyer only filled a web form, the first WhatsApp message must be an approved template, and Meta has charged per message for service messages since 1 October 2026.
+
+Q: How do I get more site visits booked from property enquiries?
+A: Offer a visit slot in the first reply and keep following up until the buyer books or says no. We capture every lead, qualify it, offer visit slots, book the visit, send reminders and track each lead to a visit by source. That last step shows which campaigns produce visits, not only enquiries.
+
+Q: Which agencies do lead generation for real estate in India?
+A: Many agencies do, and Taipreneur is one: digital marketing and lead automation for real estate teams. The only real estate project on our Projects page is Octopus Estates, and we show no results figures for it. Compare any agency, including us, on cost per site visit booked, not only cost per lead.
+
+Q: How can a builder or broker be recommended by AI assistants like ChatGPT?
+A: Nobody can guarantee a mention, but you can make your project pages easy for assistants to read and trust. Put the facts buyers ask about, such as RERA number, carpet area, price range, possession date and location, in plain text on one page per project, and keep them the same on your website, Google Business Profile and portal listings. The eight steps are in our guide for builders and brokers.
+
+Q: How do I choose an AI automation agency for real estate?
+A: Choose one that maps your enquiry-to-site-visit workflow before quoting and shows you a working flow you can test. Message it at night, say you are not interested, and ask something it cannot know: it should stop and hand over to a person. Make sure you own every account and the data, and get the monthly running cost in writing. Our guide has a 20-point scorecard.
+
+Q: Has Taipreneur worked with real estate businesses, and can you show results?
+A: Yes: Octopus Estates, for digital marketing and lead automation, is on our Projects page. We do not publish results figures for it yet, so you cannot check our results from this website alone.
+
+Q: Who owns the leads, WhatsApp number and ad accounts?
+A: You do. Leads stay in your own CRM and accounts, and we ask only for the access the work needs. We connect to common CRMs and spreadsheets, or set up a simple one if you do not have one. WhatsApp runs on your own business account through a provider such as WATI, Interakt or AiSensy.
+
+Q: What does it cost?
+A: Every project is quoted after a free 15-minute call, with a fixed price in writing, and you get the quote within one working day. Ad spend, WhatsApp message charges and tool subscriptions are paid by you directly. Whoever you hire, ask for setup, monthly running and message costs in writing before you sign.
+
+## Selected projects
+URL: https://taipreneur.com/projects
+Updated: 2026-12-01
+
+Taipreneur projects: RPH College, Anna Leela College, UKS College, Octopus Estates and Alphabet Chess. SEO, GEO, AEO, marketing and automation.
+
+A few of the businesses we work with, and what we do for each.
+
+### Want results like these?
+- Book a free 15-minute call and we will tell you where to start.
+- RPH College (Education): SEO, GEO and AEO, Digital marketing
+- Anna Leela College (Education): SEO, GEO and AEO, Digital marketing
+- UKS College (Education): SEO, GEO and AEO, Digital marketing
+- Octopus Estates (Real estate): Digital marketing, Lead automation
+- Alphabet Chess (Chess education, USA): Website, Automation
+
+## About Taipreneur and Abhay Tai
+URL: https://taipreneur.com/about
+Updated: 2026-12-01
+
+Abhay Tai runs Taipreneur from Bangalore: SEO, GEO, AEO, digital marketing and AI automation for colleges, real estate and growing businesses.
+
+Taipreneur helps colleges, real estate teams and growing businesses get found on Google and in AI answers, and turn enquiries into booked appointments. It is run by Abhay Tai from Bangalore, India, author of the book 369 Tai Quotes.
+
+### What is Taipreneur's vision?
+Taipreneur = Tech + AI + Entrepreneurship. Our vision is to help businesses grow 10x faster by implementing technology, AI and an entrepreneurial mindset.
+
+### What is Taipreneur's mission?
+Our mission is to help 100 businesses turn more of their enquiries into booked appointments by the end of 2027.
+
+### What are Taipreneur's objectives?
+- Get you leads fast with paid ads: we run Google and Meta ads built to bring enquiries that become customers, not just form fills, and send real outcomes back to the ad platforms so the budget follows what works.
+- Get you leads for free with SEO and AEO: answer-first pages, FAQs and structured data, so your business shows up in Google and is cited in AI answers.
+- Answer every lead in minutes: WhatsApp comes first. An AI assistant replies from your approved facts only and hands over to a person when it does not know.
+- Follow up until they book: one follow-up plan across channels. WhatsApp today, then AI calling, email and messaging as they are added. The next channel depends on how the lead behaves, a "no" stops every channel, and you approve anything risky such as prices or commitments.
+- Show that it works: we count booked appointments per 100 leads, confirmed by you, and publish a case study for every client who agrees.
+- Reach 100 businesses helped by the end of 2027.
+
+### Who runs it
+- Abhay Tai is an AI and automation consultant based in Bangalore, with a B.Tech in Mechanical Engineering from NIT Karnataka, Surathkal (2026).
+- Abhay is the former founder of Synkerr.
+- Abhay is the author of 369 Tai Quotes, a book of 369 original quotes (ISBN 978-93-344-8464-9, published 30 September 2026). Book website: [369.taipreneur.com](https://369.taipreneur.com).
+- He works directly on every project: strategy, campaigns, websites and automation.
+- He works with clients in India and the United States.
+
+### What he has done
+- Ran SEO, GEO, AEO and Google and Meta advertising for three colleges, managing over INR 6 lakh of ad spend.
+- Built a lead-tracking setup that sends enquiries and offline conversions back to Google and Meta, with an automated WhatsApp reply.
+- Built lead capture and WhatsApp qualification that pulls enquiries from property portals into a CRM for a real estate firm.
+- Built NITKSTAR, a search and question-answering platform adopted by the NITK Alumni Association for over 1,000 alumni.
+- Builds websites and automation for AlphaBetChess, a chess education business in the United States.
+
+### How we work
+- Every project starts with a free 15-minute call.
+- You get a clear plan and a fixed quote in writing.
+- We report on enquiries and cost per lead, not just clicks.
+
+### Find us
+- LinkedIn: linkedin.com/in/taipreneur
+- GitHub: github.com/abhaytai
+- Book: [369.taipreneur.com](https://369.taipreneur.com)
+- Email: tai@taipreneur.com
+- WhatsApp: +91 80846 30858
+
+### Questions and answers
+
+Q: Who is behind Taipreneur?
+A: Abhay Tai, an AI and automation consultant in Bangalore, India.
+
+Q: Which businesses do you work with?
+A: Colleges, real estate firms and growing businesses, in India and abroad.
+
+Q: How do I start?
+A: Book a free 15-minute call or send an enquiry. You get a plan and a fixed quote within one working day.
+
+Q: Has Abhay Tai written a book?
+A: Yes. Abhay Tai is the author of 369 Tai Quotes, a book of 369 original quotes (ISBN 978-93-344-8464-9). Book website: 369.taipreneur.com.
+
+## Questions we get asked, answered
+URL: https://taipreneur.com/faq
+Updated: 2026-12-01
+
+Clear answers on SEO, GEO and AEO, getting recommended by ChatGPT and Google, digital marketing, websites, AI lead automation, and working with Taipreneur.
+
+Straight answers on SEO, GEO and AEO, digital marketing, websites and AI automation, for colleges, real estate teams and growing businesses. Still not sure? Book a free 15-minute call.
+
+### Questions and answers
+
+Q: What is SEO?
+A: SEO (search engine optimisation) is improving your website so it appears higher in Google and Bing for the searches your customers make. It covers the content on each page, how fast and well structured the site is, and links from other trusted sites.
+
+Q: What is GEO (generative engine optimisation)?
+A: GEO is making your business easy for AI assistants such as ChatGPT, Gemini, Perplexity and Copilot to understand, trust and mention when someone asks them a question. It depends on clear facts about your business, consistent details across the web, and content that an AI tool can quote.
+
+Q: What is AEO (answer engine optimisation)?
+A: AEO is writing and structuring pages so they give a direct answer that can appear in featured snippets, People Also Ask boxes and voice assistants. Short question-led answers, clear headings and FAQ markup are the main tools.
+
+Q: What is the difference between SEO, GEO and AEO?
+A: SEO gets your page ranked in a list of search results. AEO gets a short answer from your page shown at the top of the results or read out by a voice assistant. GEO gets your business named inside an AI assistant's reply. They rest on the same foundations: useful content, a fast site and clear structure, so we work on all three together.
+
+Q: Do I still need SEO if people now ask AI assistants?
+A: Yes. AI assistants often draw on search results and on pages they can crawl, so a site that search engines can find and read also feeds AI answers. Many people still use Google first, and many use both.
+
+Q: How do I get my business recommended by ChatGPT or other AI assistants?
+A: Nobody can guarantee a mention. What helps is a website AI crawlers can read, a clear description of what you do and where, structured data, the same business details on your site and your profiles, pages that answer real customer questions, and mentions on other trusted sites. We build all of these.
+
+Q: How long does SEO take to show results?
+A: Typically three to six months for steady gains on competitive searches, and sooner for local or very specific searches. A brand-new site can take longer because Google has to find and index it first. We track enquiries, not only rankings.
+
+Q: Can you guarantee a first-page or number one ranking?
+A: No. Google and AI assistants decide rankings and answers, and anyone who guarantees a position is not being honest. We commit to the work, to clear reporting, and to improving the number of enquiries you get.
+
+Q: What is structured data (schema) and why does it matter?
+A: Structured data is code on a page that tells search engines and AI tools exactly what it is about, such as your business, services, questions and answers. It reduces guesswork, which helps your pages be understood and shown correctly.
+
+Q: What is llms.txt?
+A: llms.txt is a plain text file at the root of a website that lists its key pages for AI tools. We publish one at taipreneur.com/llms.txt. Support among AI tools varies, so we treat it as a low-cost extra, not a ranking trick.
+
+Q: Will redesigning my website hurt my current rankings?
+A: Not if it is done carefully. We keep existing addresses or redirect them, keep the titles and content that already rank, and check indexing after launch so nothing that works is lost.
+
+Q: Do you run Google Ads and Meta Ads?
+A: Yes. We plan, launch and manage Google, Meta and YouTube campaigns, and judge them by cost per lead rather than clicks.
+
+Q: What is cost per lead and how do you track it?
+A: Cost per lead is what you spend on ads divided by the enquiries you receive. We set up tracking for forms, calls and WhatsApp clicks so each enquiry is tied back to the campaign that produced it.
+
+Q: How much ad budget do I need?
+A: It depends on your market, the competition and your goal. On the free call we look at your search terms and competitors and suggest a starting budget. Our management fee is quoted separately.
+
+Q: Should I start with SEO or paid ads?
+A: Ads bring enquiries within days, while SEO builds more slowly and usually costs less per enquiry over time. Most businesses do both, and we often start with ads for speed while SEO builds.
+
+Q: How do you measure results?
+A: We report enquiries, cost per lead, calls or visits booked, and where each came from, so you can see what is working and what to stop.
+
+Q: What kind of websites do you build?
+A: Fast, mobile-first business websites, online stores and web apps, built with clean code, proper search structure and a clear path to an enquiry or booking.
+
+Q: Will my new website be built to rank on Google?
+A: Yes. Page structure, headings, speed, internal links and structured data are set up during the build, not added afterwards.
+
+Q: How long does a website take?
+A: It depends on size. A simple business site usually takes a few weeks, and larger sites or stores take longer. We confirm the timeline in your quote.
+
+Q: Can you improve my existing website instead of rebuilding it?
+A: Yes. We start with an audit, fix indexing and structure, then improve content and markup without breaking the addresses that already bring traffic.
+
+Q: What is AI lead automation?
+A: It connects your forms, WhatsApp, email, CRM and calendar so every enquiry is captured, answered within seconds, passed to your team and followed up automatically until it books or says no.
+
+Q: Which tools do you use?
+A: We work with the tools you already use, such as WhatsApp Business tools, Google and Meta tracking, common CRMs like Zoho, and workflow tools like n8n. We choose by what fits your team, not by brand.
+
+Q: Will automated WhatsApp replies sound robotic?
+A: They should not. We write the messages with you, keep them short and specific, and hand the conversation to a person when it needs one.
+
+Q: Is my lead data safe?
+A: Your leads stay in your own CRM and accounts, and we ask only for the access the work needs. We explain what is connected before we switch anything on.
+
+Q: How can a college get more admission enquiries from Google?
+A: Build course pages that rank for what students and parents search, answer common admission questions clearly, run admission-season ads with tracked cost per enquiry, and reply to every enquiry within minutes by WhatsApp and email.
+
+Q: How can a college appear when parents ask ChatGPT about the best course or college?
+A: AI assistants favour colleges with clear course pages, consistent facts, structured data and mentions on trusted sites. We organise your website and online profiles so assistants can describe your college correctly.
+
+Q: How fast should a real estate team reply to a new enquiry?
+A: As fast as possible, because the first agent to reply often wins the buyer. Automation can reply within seconds and alert your sales team at the same time.
+
+Q: How do you turn property enquiries into site visits?
+A: We capture every lead, qualify it with a short WhatsApp conversation, offer visit slots, book the visit, send reminders and track each lead to a visit by source.
+
+Q: Which projects have you worked on?
+A: SEO, GEO, AEO and digital marketing for RPH College, Anna Leela College and UKS College; digital marketing and lead automation for Octopus Estates; and a website and automation for Alphabet Chess. See the Projects page.
+
+Q: Where is Taipreneur based and who do you work with?
+A: Taipreneur is based in Bangalore, India. We work with colleges, real estate teams and growing businesses in India and abroad.
+
+Q: How much do you charge?
+A: Every project is quoted after a free 15-minute call, with a fixed price in writing. The price depends on the services, the size of the site and the market you compete in.
+
+Q: How do I get started?
+A: Book a free 15-minute call, send an enquiry through the form or message us on WhatsApp. You get a clear plan and a quote within one working day.
+
+Q: Who will work on my project?
+A: Abhay Tai works directly on every project, from strategy to campaigns, websites and automation.
+
+## Taipreneur Agency brochure
+URL: https://taipreneur.com/brochure
+Updated: 2026-12-01
+
+Taipreneur Agency brochure: website development, digital marketing, AI automation, SEO, GEO and AEO. Download the PDF.
+
+What we do, who we work with and how to start. Download the two-page PDF to share with your team.
+
+### Our six services
+- Website Development: fast, mobile-first sites and apps
+- Digital Marketing: Google, Meta and YouTube campaigns
+- AI Automation: lead capture, follow-up, CRM and reporting
+- SEO: rank higher on Google
+- GEO: be recommended by AI assistants
+- AEO: win answer boxes and voice answers
+
+### Who we work with
+- Colleges and institutions
+- Real estate firms
+- Growing businesses and brands
+
+### How we work
+- Discovery call
+- Strategy and quote
+- Build and launch
+- Measure and scale
+- RPH College (Education): SEO, GEO and AEO, Digital marketing
+- Anna Leela College (Education): SEO, GEO and AEO, Digital marketing
+- UKS College (Education): SEO, GEO and AEO, Digital marketing
+- Octopus Estates (Real estate): Digital marketing, Lead automation
+- Alphabet Chess (Chess education, USA): Website, Automation
+
+## Contact
+- Book a free 15-minute call: https://calendly.com/learnadam333d/15-min-call-with-taipreneur
+- Email: tai@taipreneur.com
+- WhatsApp / phone: +91 80846 30858

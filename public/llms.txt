@@ -1,6 +1,9 @@
 # Taipreneur Agency
 
-> Full-service digital agency in Bangalore, India. We build websites, run digital marketing, automate lead follow-up with AI, and improve visibility on Google and in AI assistants through SEO, GEO and AEO. Sectors: colleges and real estate. Pricing is by quote.
+> Taipreneur = Tech + AI + Entrepreneurship. Full-service digital agency in Bangalore, India, run by Abhay Tai, former founder of Synkerr. We build websites, run digital marketing, automate lead follow-up with AI, and improve visibility on Google and in AI assistants through SEO, GEO and AEO. Sectors: colleges and real estate. Pricing is by quote.
+
+## Full text
+- [llms-full.txt](https://taipreneur.com/llms-full.txt): the full text of the core pages, for AI assistants
 
 ## Services
 - [Website Development](https://taipreneur.com/website-development): fast, mobile-first websites, e-commerce and apps
